@@ -65,7 +65,9 @@
 	.say h1 img { width: 100%; height: auto; filter: drop-shadow(0 6px 0 #0b1f2288); }
 	.say p { font-size: var(--s1); line-height: 1.35; max-width: 21em; margin: 1.5rem 0; color: #fff6dc; }
 	.go { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; }
-	.twig { width: 464px; height: auto; margin: 1.1rem 0 0 -14px; }
+	.twig { width: 464px; height: auto; margin: 1.1rem 0 0 -14px; animation: grow 1.5s cubic-bezier(0.3, 0.7, 0.3, 1) 300ms both; }
+	@keyframes grow { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+	@media (prefers-reduced-motion: reduce) { .twig { animation: none; } }
 	.film { background: #10251f; padding: clamp(2.5rem, 6vw, 5rem) var(--edge); }
 	.film > :global(figure) { max-width: 1280px; margin: 0 auto; }
 	.root { background: linear-gradient(#160f0c, #211610); padding: clamp(3rem, 7vw, 6rem) var(--edge); display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem 5rem; align-items: end; }

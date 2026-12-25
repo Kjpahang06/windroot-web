@@ -124,7 +124,7 @@
 	section { position: relative; background: #4a7a35; display: grid; grid-template-columns: minmax(19rem, 34rem) 1fr; }
 	.words { padding: clamp(3rem, 8vw, 6.5rem) 2.5rem clamp(3rem, 8vw, 6rem) var(--edge); background: linear-gradient(90deg, #274b2b 72%, #274b2b00); position: relative; z-index: 2; margin-right: -7rem; padding-right: 8.5rem; }
 	h2 { margin-bottom: 1.2rem; }
-	.now { font-weight: 700; color: var(--gold); }
+	.now { font-weight: 700; color: var(--gold); min-height: 3.1em; }
 	.turns { display: flex; gap: 0.6rem; }
 	.field { min-height: 620px; overflow: hidden; position: relative; }
 	canvas { position: absolute; left: 0; top: 0; cursor: crosshair; touch-action: manipulation; }

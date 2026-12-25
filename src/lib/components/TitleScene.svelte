@@ -22,7 +22,7 @@
 </script>
 
 <div class="scene pixel" bind:clientWidth={vw} bind:clientHeight={vh} aria-hidden="true" style="--sway:{wind.x}">
-	<div class="world" style="transform:scale({lay.big}) translate({-lay.x}px,{-lay.y}px)">
+	<div class={["world", { set: vw > 0 }]} style="transform:scale({lay.big}) translate({-lay.x}px,{-lay.y}px)">
 		<img class="back" src="/art/title/back.webp" alt="" width="766" height="360" fetchpriority="high" />
 		<img class="crown" src="/art/title/front.webp" alt="" width="255" height="167" />
 		<i class="glow"></i>
@@ -36,6 +36,8 @@
 	.scene { position: absolute; inset: 0; overflow: hidden; background: #8ec8e6; }
 	.world { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
 	.world > * { position: absolute; max-width: none; }
+	/* the picture is laid out for a wide window first; a tall one waits a moment for its own */
+	@media (max-aspect-ratio: 1/1) { .world { opacity: 0; } .world.set { opacity: 1; transition: opacity 260ms; } }
 	.back { left: -60px; top: -60px; }
 	.crown { left: 225px; top: 3px; transform-origin: 50% 100%; animation: sway 7s ease-in-out infinite; }
 	.oak { transform-origin: 40% 100%; }

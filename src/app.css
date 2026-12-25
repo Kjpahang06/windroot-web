@@ -46,23 +46,24 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* The plank: the button of the game itself, a teal plate held by a branch with two leaves. The art is cut in nine so it fits any words. */
 .plank {
 	display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 4rem; padding: 0.9rem 2rem 1.05rem;
-	font: 700 var(--s1) / 1 var(--head); color: #fff3cf; text-decoration: none; text-shadow: 0 2px 0 #0b1f22; background: none;
+	font: 700 var(--s1) / 1 var(--head); color: #fff3cf; text-decoration: none; text-shadow: 0 2px 0 #0b1f22; background: linear-gradient(#245c54, #245c54) 50% / calc(100% - 20px) calc(100% - 20px) no-repeat; transition: filter 180ms, translate 120ms;
 	border: 1px solid transparent; border-image: url(/art/ui/plank-lit.png) 27 fill / 27px / 0 stretch; image-rendering: pixelated;
 }
-.plank.quiet { border-image-source: url(/art/ui/plank.png); }
+.plank.quiet { border-image-source: url(/art/ui/plank.png); background-image: linear-gradient(#1e3a36, #1e3a36); }
 .plank:hover { filter: brightness(1.18); }
 .plank:active { translate: 0 3px; }
 .plank.small { min-height: 3.4rem; padding: 0.7rem 1.4rem 0.8rem; font-size: 1.1rem; }
 
 @media (max-width: 385px) { .plank { padding-inline: 1.15rem; font-size: 1.3rem; } }
 
-/* Pages leave with the wind. */
-@view-transition { navigation: auto; }
-::view-transition-old(root) { animation: 260ms ease-in both leave; }
-::view-transition-new(root) { animation: 340ms ease-out both arrive; }
-@keyframes leave { to { opacity: 0; translate: calc(var(--wx, 1) * 46px) calc(var(--wy, 0) * 46px); } }
-@keyframes arrive { from { opacity: 0; translate: calc(var(--wx, 1) * -46px) calc(var(--wy, 0) * -46px); } }
+/* A picture that is still on its way: a shimmer in its place, blown along like everything here. */
+img.wait { color: transparent; background: linear-gradient(100deg, #ffffff0d 30%, #ffffff2b 48%, #ffffff0d 66%) 0 0 / 300% 100%, #7ea38a24; animation: shimmer 1.4s linear infinite; }
+img.came { animation: came 320ms ease-out; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+@keyframes came { from { opacity: 0; } }
+/* While the leaves cover the page it goes to its top at once. */
+html.sweeping { scroll-behavior: auto; }
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
-	::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+	img.wait, img.came { animation: none; }
 }

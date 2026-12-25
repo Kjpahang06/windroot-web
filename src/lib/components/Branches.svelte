@@ -1,6 +1,16 @@
 <script lang="ts">
 	// Everything in the game, tied to the World Tree the way people used to tie their ribbons. The wind moves them.
 	import { wind } from '#lib/wind.svelte.ts';
+	// the banners roll out when the tree comes into view
+	let box: HTMLElement;
+	let out = $state(true);
+	$effect(() => {
+		if (matchMedia('(prefers-reduced-motion: reduce)').matches || box.getBoundingClientRect().top < innerHeight) return;
+		out = false;
+		const eye = new IntersectionObserver(([e]) => { if (e.isIntersecting) { out = true; eye.disconnect(); } }, { threshold: 0.3 });
+		eye.observe(box.querySelector('ul')!);
+		return () => eye.disconnect();
+	});
 	// x, y: where on the painting the string is tied (its own pixels); len: how far it hangs
 	const ribbons = [
 		{ n: 16, name: 'heroes', href: '/wiki/heroes', pic: '/art/skills/galeblade-3.webp', x: 492, y: 113, len: 24, text: 'Each fights by a rule of their own' },
@@ -18,7 +28,7 @@
 	const left = $derived((w || 1440) / 2 - 606 * k), top = $derived((h || 760) - 270 * k);
 </script>
 
-<section aria-labelledby="all-h" bind:clientWidth={w} bind:clientHeight={h} style="--lean:{wind.x * 7}deg;--k:{k}px">
+<section aria-labelledby="all-h" class={{ rolled: !out }} bind:this={box} bind:clientWidth={w} bind:clientHeight={h} style="--lean:{wind.x * 7}deg;--k:{k}px">
 	<img class="paint pixel" src="/art/lands/bloom.webp" alt="" width="900" height="270" loading="lazy" style="width:{900 * k}px;height:{270 * k}px;left:{left}px;top:{top}px" />
 	<div class="say">
 		<h2 id="all-h">Tied to the branches</h2>
@@ -26,7 +36,7 @@
 	</div>
 	<ul>
 		{#each ribbons as r, i (r.name)}
-			<li style="--x:{left + r.x * k}px;--y:{top + r.y * k}px;--len:{r.len * k}px;--cloth:url(/art/ui/cloth-{r.name}.png);--d:{-i * 0.7}s">
+			<li style="--x:{left + r.x * k}px;--y:{top + r.y * k}px;--len:{r.len * k}px;--cloth:url(/art/ui/cloth-{r.name}.png);--d:{-i * 0.7}s;--i:{i}">
 				<a href={r.href}>
 					<img src={r.pic} alt="" width="84" height="84" loading="lazy" />
 					<strong>{r.n} {r.name}</strong>
@@ -52,6 +62,8 @@
 	a img { width: 56px; height: 56px; image-rendering: pixelated; }
 	strong { font: 700 1.32rem/1 var(--head); }
 	span { font-size: 1.02rem; }
+	a { transition: clip-path 620ms cubic-bezier(0.25, 0.8, 0.3, 1) calc(var(--i) * 70ms), filter 180ms; clip-path: inset(-24px -24px -4px); }
+	.rolled a { clip-path: inset(-24px -24px 86%); }
 	a:hover, a:focus-visible { filter: brightness(1.18); }
 	li:hover, li:focus-within { z-index: 3; animation-play-state: paused; }
 	@keyframes hang { from { rotate: calc(var(--lean) * -1 - 1.6deg); } to { rotate: calc(var(--lean) * -0.35 + 1.6deg); } }
