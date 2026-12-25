@@ -87,6 +87,9 @@
 	input::placeholder { color: #6b5441; opacity: 1; }
 	input::-webkit-search-cancel-button { appearance: none; }
 	.list { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; right: 0; max-height: min(30rem, 62vh); overflow-y: auto; background: #f6eed5; color: var(--ink); border: 2px solid var(--bark); box-shadow: 0 10px 0 -4px #0004; }
+	.list:not([hidden]) { animation: drop 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+	@keyframes drop { from { opacity: 0; translate: 0 -8px; } }
+	@media (prefers-reduced-motion: reduce) { .list:not([hidden]) { animation: none; } }
 	.row { display: grid; grid-template-columns: 42px 1fr auto; column-gap: 0.8rem; align-items: center; padding: 0.45rem 0.7rem; min-height: 56px; cursor: pointer; }
 	.row[aria-selected='true'] { background: var(--gold); }
 	.pic { grid-row: span 2; max-width: 42px; max-height: 42px; width: 100%; overflow: hidden; margin: auto; display: block; }

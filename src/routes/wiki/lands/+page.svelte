@@ -42,7 +42,7 @@
 	ol, ul { list-style: none; margin: 0; padding: 0; }
 	ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.4rem 1.6rem; }
 	a { display: block; text-decoration: none; }
-	.view { position: relative; display: block; height: 200px; overflow: hidden; border-bottom: 6px solid var(--l1); }
+	.view { position: relative; display: block; height: 200px; overflow: hidden; border-bottom: 6px solid var(--l1); background: var(--l0); }
 	.view img { position: absolute; left: 50%; bottom: -48px; translate: -50% 0; max-width: none; }
 	.name { display: inline-block; margin-top: 0.6rem; font: 700 1.55rem / 1.1 var(--head); }
 	a:hover .name { text-decoration: underline; text-underline-offset: 0.15em; }

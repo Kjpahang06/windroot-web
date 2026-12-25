@@ -24,7 +24,14 @@
 .wiki select, .wiki .field { height: 2.9rem; padding: 0 2.2rem 0 0.7rem; font: 400 1.1rem var(--body); color: var(--ink); border: 2px solid var(--bark); border-radius: 0; background: #f6eed5; appearance: none; max-width: 100%; }
 .wiki select { background: #f6eed5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' shape-rendering='crispEdges'%3E%3Cpath fill='%233d261b' d='M0 0h10v2H8v2H6v2H4V4H2V2H0z'/%3E%3C/svg%3E") right 0.7rem center / 15px 9px no-repeat; }
 .wiki .field { padding-right: 0.7rem; }
-.wiki .count { margin: 0.4rem 0 1.4rem; color: var(--ink-soft); }
-.wiki .clear { border: 0; background: none; padding: 0 0.2rem; min-height: 44px; color: var(--wax); font-weight: 700; text-decoration: underline; text-underline-offset: 0.18em; }
+.wiki .tally { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem 1.2rem; min-height: 3.6rem; max-width: 36rem; margin: 0 0 1rem; }
+.wiki .count { margin: 0; color: var(--ink-soft); line-height: 1.3; }
+.wiki .tally .plank { flex: none; transition: opacity 180ms, visibility 180ms; }
+.wiki .away { visibility: hidden; opacity: 0; }
+/* A short list must not pull the page up from under the filters. */
+.wiki .results { min-height: 100svh; }
+.wiki .results > :first-child > h2 { margin-top: 1rem; }
 .wiki [id] { scroll-margin-top: 1.2rem; }
+.wiki li { transition: background-color 400ms, box-shadow 400ms; }
 .wiki li[data-found] { background: #f3bd5566; box-shadow: 0 0 0 0.6rem #f3bd5566; }
+@media (prefers-reduced-motion: reduce) { .wiki li, .wiki .tally .plank { transition: none; } }
