@@ -110,7 +110,7 @@
 <section aria-labelledby="wind-h">
 	<div class="words">
 		<h2 id="wind-h">The wind decides</h2>
-		<p>It blows in eight directions and turns in the middle of a fight. With it behind you, you run faster and dash farther. Against it you are slower, but your Gale fills twice as fast. When Gale is full, you choose where it blows.</p>
+		<p>The world has no wind left, but the seed you carry still stirs it wherever you go. It blows in eight directions and turns in the middle of a fight. With it behind you, you run faster and dash farther. Against it you are slower, but your Gale fills twice as fast. When Gale is full, you choose where it blows.</p>
 		<p>Try it here. Turn the compass in the corner: arrows bend, and fire walks downwind. Tap the grass to shoot.</p>
 		<p class="now" aria-live="polite">The wind blows {wind.name}.{#if bent} {bent} curved {bent === 1 ? 'arrow has' : 'arrows have'} hit.{/if}</p>
 		<div class="turns" role="group" aria-label="Turn the wind">
