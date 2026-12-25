@@ -15,6 +15,21 @@
 	const land = (id: string | null) => lands.find((l) => l.id === id);
 	const chosen = $derived(road.map(land));
 	const done = $derived(road.every(Boolean));
+	// Until a land is picked its frame shows the ones you could pick, one after another.
+	let near = $state(false), beat = $state(0);
+	let end: HTMLElement;
+	$effect(() => {
+		let id: ReturnType<typeof setInterval> | undefined;
+		const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const eye = new IntersectionObserver(([e]) => {
+			clearInterval(id);
+			if (!e.isIntersecting) return;
+			near = true;
+			if (!still) id = setInterval(() => beat++, 3200);
+		}, { rootMargin: '700px' });
+		eye.observe(end);
+		return () => { eye.disconnect(); clearInterval(id); };
+	});
 	const count = stages.reduce((n, s) => n * s.length, 1);
 </script>
 
@@ -36,7 +51,7 @@
 		</div>
 	{/each}
 	<!-- The road itself: always there, and filled in land by land. It keeps its height, so nothing jumps. -->
-	<div class="end">
+	<div class="end" bind:this={end}>
 		<h3>Your road</h3>
 		<ol class="road">
 			{#each chosen as l, s (s)}
@@ -44,10 +59,10 @@
 					<a href="#fork-{s}" aria-label={l ? `${place[s]}: ${l.name}, ${l.elderName}. Change it` : `${place[s]}: choose one`}>
 						<span class="pic">
 							{#if l}{#key l.id}<span class="land" style="background-image:url(/art/lands/{l.id}.webp)" in:fade={soft}><Sprite src="/art/elders/{l.elder}.webp" w={144} frames={8} cols={12} rows={2} scale={2} seconds={1.6} /></span>{/key}
-							{:else}<img class="seed" src="/art/bits/seed.webp" alt="" width="22" height="24" loading="lazy" />{/if}
+							{:else if near}{#each stages[s] as o, i (o.id)}<span class={['land', 'maybe', { now: (beat + s) % stages[s].length === i }]} style="background-image:url(/art/lands/{o.id}.webp)"><Sprite src="/art/elders/{o.elder}.webp" w={144} frames={8} cols={12} rows={2} scale={2} still /></span>{/each}{/if}
 						</span>
 						<b>{l ? l.name : place[s]}</b>
-						<span class="who">{l ? l.elderName : 'Not chosen yet'}</span>
+						<span class="who">{l ? l.elderName : stages[s].length === 2 ? 'Two ways to go' : 'Three ways to go'}</span>
 					</a>
 				</li>
 			{/each}
@@ -104,7 +119,12 @@
 	.home img { width: calc(100% - 18px); height: calc(100% - 18px); object-fit: cover; object-position: 80% 50%; }
 	.home .green { opacity: 0; transition: opacity 900ms; }
 	.home.walked .green { opacity: 1; }
-	.seed { width: 44px; height: 48px; image-rendering: pixelated; filter: grayscale(1) brightness(0.55); }
+	/* a land not picked yet: dusk over it, and its elder only a shape */
+	.maybe { opacity: 0; transition: opacity 1100ms; }
+	.maybe.now { opacity: 1; }
+	.maybe::after { content: ''; position: absolute; inset: 0; background: #0b1a2247; }
+	.maybe :global(.sprite) { filter: brightness(0.3) saturate(0.7); z-index: 1; }
+	.road a:hover .maybe::after { background: #0b1a2214; }
 	.road b { font: 700 var(--s1) / 1.15 var(--head); margin-top: 0.9rem; color: #fff3cf; }
 	.road li:not(.walked) b { color: #c9bc95; }
 	.who { font-size: 1.1rem; line-height: 1.3; color: #c9bc95; margin-top: 0.2rem; min-height: 2.6em; }
@@ -126,5 +146,5 @@
 		.road li.walked:not(:last-child)::after { background: linear-gradient(90deg, #17100c 0 3px, #ffdf8a 3px 6px, #d8932f 6px 9px, #17100c 9px); }
 		.foot { min-height: 8.5rem; align-content: start; }
 	}
-	@media (prefers-reduced-motion: reduce) { .place img, .name, .home .green { transition: none; } }
+	@media (prefers-reduced-motion: reduce) { .place img, .name, .home .green, .maybe { transition: none; } }
 </style>
