@@ -7,7 +7,14 @@
 	let table = $state<HTMLDivElement>();
 	let frame = $state<HTMLIFrameElement>();
 	function start() { on = true; table?.focus({ preventScroll: true }); }
-	const keys = [['Move', 'W A S D', 'Left thumb, anywhere on the left half'], ['Aim', 'Mouse', 'Drag a skill button'], ['Attack', 'Left click', 'Large round button'], ['Two skills', 'Right click or Q, and E', 'The two buttons beside it'], ['Ultimate / once charged', 'R', 'The glowing button'], ['Dash, nothing can hurt you in it', 'Space', 'Dash button'], ['Choose the wind when Gale is full', 'G', 'Gale button'], ['Use / open / talk', 'F', 'Shows up when something is near']];
+	// The whole screen for the game, begun if it is not running yet. An iPhone cannot do this for a part of a page, so there the game opens on its own.
+	async function full() {
+		if (!table?.requestFullscreen) { location.href = site.play; return; }
+		if (!on) start();
+		await table.requestFullscreen().catch(() => { location.href = site.play; });
+		frame?.focus();
+	}
+	const keys = [['Move', 'W A S D', 'Left thumb, anywhere on the left half'], ['Aim', 'Mouse', 'Drag a skill button'], ['Attack', 'Left click', 'Large round button'], ['Two skills', 'Right click or Q / E', 'The two buttons beside it'], ['Ultimate / once charged', 'R', 'The glowing button'], ['Dash / nothing can hurt you in it', 'Space', 'Dash button'], ['Choose the wind when Gale is full', 'G', 'Gale button'], ['Use / open / talk', 'F', 'Shows up when something is near']];
 </script>
 
 <Head title="Play Windroot in your browser" text="Play the whole game in your browser, on a computer, phone or tablet. Nothing to install." picture="/art/share.jpg" />
@@ -32,6 +39,12 @@
 	{#if on}
 		<iframe bind:this={frame} src={site.play} title="Windroot, the game" allow="fullscreen; autoplay; gamepad; screen-wake-lock" onload={() => { here = true; frame?.focus(); }}></iframe>
 	{/if}
+</div>
+
+<div class="bar">
+	<button class="plank small" onclick={full}>Full screen</button>
+	<a class="plank small quiet" href={site.play} target="_blank" rel="noopener">Open in a new tab</a>
+	<p class="desk">Press Esc to leave the full screen.</p>
 </div>
 
 <div class="under">
@@ -70,7 +83,11 @@
 	.big { font-size: 1.9rem; padding: 0.9rem 2.6rem 1rem; }
 	.hand { display: none; }
 	@media (pointer: coarse) { .desk { display: none; } .hand { display: inline-flex; } p.hand { display: block; } }
-	.under { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem 4.5rem; padding: clamp(2.5rem, 6vw, 5rem) var(--edge); }
+	.table:fullscreen { height: 100%; min-height: 0; }
+	.table:fullscreen iframe { max-width: none; }
+	.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.2rem; padding: 1.4rem var(--edge); border-bottom: 1px solid #2b4f4c; }
+	.bar p { margin: 0; opacity: 0.8; }
+	.under { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem 4.5rem; padding: clamp(2.2rem, 5vw, 4rem) var(--edge) clamp(2.5rem, 6vw, 5rem); }
 	h2 { font-size: var(--s2); margin-bottom: 1rem; }
 	table { border-collapse: collapse; width: 100%; margin-bottom: 1.2rem; }
 	th, td { text-align: left; vertical-align: top; padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid #2b4f4c; }
