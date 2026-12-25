@@ -15,6 +15,7 @@
 	--gust: #86e6da;
 	--head: 'Alegreya SC', 'Alegreya', Georgia, serif;
 	--body: 'Alegreya', Georgia, serif;
+	--bar: 76px;
 	--edge: clamp(1.1rem, 5vw, 5.5rem);
 	--s-1: 0.95rem;
 	--s0: 1.2rem;
@@ -24,7 +25,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { background: var(--night); color: var(--parch); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { background: var(--night); color: var(--parch); scroll-behavior: smooth; scroll-padding-top: var(--bar); -webkit-text-size-adjust: 100%; }
 body { margin: 0; font: 400 var(--s0) / 1.55 var(--body); overflow-x: hidden; text-rendering: optimizeLegibility; }
 h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; line-height: 1.1; margin: 0; text-wrap: balance; }
 h1 { font-size: var(--s3); }
@@ -54,6 +55,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .plank:active { translate: 0 3px; }
 .plank.small { min-height: 3.4rem; padding: 0.7rem 1.4rem 0.8rem; font-size: 1.1rem; }
 
+@media (max-width: 760px) { :root { --bar: 70px; } }
 @media (max-width: 385px) { .plank { padding-inline: 1.15rem; font-size: 1.3rem; } }
 
 /* A picture that is still on its way: a shimmer in its place, blown along like everything here. */

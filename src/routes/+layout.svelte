@@ -15,8 +15,13 @@
 
 <a class="skip" href="#main">Skip to the page</a>
 <Header over={home} />
-<main id="main">{@render children()}</main>
+<main id="main" class={{ under: !home }}>{@render children()}</main>
 <Footer />
 <Leaves behind={page.url.pathname.startsWith('/wiki')} />
 <Compass />
 <LeafSweep />
+
+<style>
+	/* the bar at the top lies over the page */
+	.under { padding-top: var(--bar); }
+</style>
