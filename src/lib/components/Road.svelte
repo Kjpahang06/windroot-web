@@ -56,7 +56,15 @@
 	.name { font: 700 var(--s2) / 1.05 var(--head); }
 	.rule { max-width: 34ch; line-height: 1.3; margin-top: 0.25rem; }
 	.picked .place:not(.on) { filter: brightness(0.45) saturate(0.55); }
-	.picked .on { flex-grow: 1.8; }
+	/* the land you pick opens up until its whole picture shows, never taller than the window */
+	.picked { align-items: stretch; }
+	.picked .place { height: auto; }
+	.picked .on { flex: 0 0 min(93%, 88svh * 16 / 9); aspect-ratio: 16 / 9; }
+	.picked .on img { width: 100%; scale: 1; }
+	.picked .on::after { inset: 68% 0 0; opacity: 0.75; }
+	.picked .place:not(.on) { flex: 1 1 0; padding-inline: 0; }
+	.picked .place:not(.on) .rule { display: none; }
+	.picked .place:not(.on) .name { writing-mode: vertical-rl; rotate: 180deg; justify-self: center; font-size: var(--s1); white-space: nowrap; }
 	.picked .place:not(.on):hover { filter: brightness(0.8); }
 	.place:has(:focus-visible) { outline: 4px solid var(--gold); outline-offset: -6px; }
 	.end { padding: 2.2rem var(--edge) 0; min-height: 7rem; }
@@ -67,8 +75,9 @@
 		legend { float: none; }
 		.place { height: 46vw; padding-left: var(--edge); margin-bottom: 6px; transition: height 320ms; }
 		.place img { width: 100%; }
-		.picked .place:not(.on) { height: 22vw; min-height: 76px; }
-		.picked .place:not(.on) .rule { display: none; }
+		.picked .place:not(.on) { height: 22vw; min-height: 76px; padding-left: var(--edge); }
+		.picked .on { height: 56.25vw; aspect-ratio: auto; }
+		.picked .place:not(.on) .name { writing-mode: initial; rotate: none; justify-self: start; }
 	}
 	@media (prefers-reduced-motion: reduce) { .place, .place img { transition: none; } }
 </style>
