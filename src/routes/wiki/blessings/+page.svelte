@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { settle } from '#lib/wiki/settle.ts';
 	import Things from '#lib/wiki/Things.svelte';
 	import { elements, rarities } from '#lib/wiki/words.ts';
 	import type { PageProps } from './$types';
@@ -13,6 +14,10 @@
 	);
 	const groups = $derived(elements.map((e) => ({ e, list: shown.filter((b) => b.element === e).sort((a, b) => rarities.indexOf(a.rarity) - rarities.indexOf(b.rarity)) })).filter((g) => g.list.length));
 	const filtered = $derived(!!(element || rarity || changes));
+	// by keyboard, the button that goes away hands the focus back
+	function clear(e: MouseEvent) { element = rarity = changes = ''; if (!e.detail) document.getElementById('element')?.focus(); }
+	let results = $state<HTMLElement>();
+	$effect.pre(() => { void groups; settle(results); });
 	const with_: Record<string, string> = { Attack: 'your attack', 'Skill 1': 'your first skill', 'Skill 2': 'your second skill', Skills: 'both skills', Ultimate: 'your ultimate', Dash: 'your dash' };
 	const when: Record<string, string> = { Kills: 'Works when you bring something down', Poison: 'Works on poison', Burn: 'Works on fire', Wind: 'Works with the wind', 'Stand still': 'Works while you stand still', Death: 'Works when you would fall', Hurt: 'Works when you are hurt', Frozen: 'Works on what is frozen', 'Every 8 s': 'Works every 8 s', Move: 'Works while you move', Hits: 'Works when you hit', Crits: 'Works on critical hits' };
 	const tag = (b: { rarity: string; skill: string }) => (with_[b.skill] ? `${b.rarity}, changes ${with_[b.skill]}` : `${b.rarity}. ${when[b.skill] ?? b.skill}`);
@@ -46,17 +51,21 @@
 			<option value="">Anything</option><option value="Attack">Attack</option><option value="Skill 1">First skill</option><option value="Skill 2">Second skill</option><option value="Ultimate">Ultimate</option><option value="Dash">Dash</option><option value="other">Something else</option>
 		</select>
 	</div>
-	{#if filtered}<button type="button" class="clear" onclick={() => (element = rarity = changes = '')}>Show all again</button>{/if}
 </div>
-<p class="count" aria-live="polite">{filtered ? `${shown.length} of ${data.blessings.length}` : `${data.blessings.length} in all, seven for each element`}</p>
+<div class="tally">
+	<p class="count" aria-live="polite">{filtered ? `${shown.length} of ${data.blessings.length}` : `${data.blessings.length} in all, seven for each element`}</p>
+	<button type="button" class={['plank small', { away: !filtered }]} onclick={clear}>Show all again</button>
+</div>
 
+<div class="results" bind:this={results}>
 {#each groups as g (g.e)}
 	<section class={g.e.toLowerCase()}>
 		<h2><span class="mark" aria-hidden="true"></span>{g.e}</h2>
 		<Things list={g.list.map((b) => ({ slug: b.slug, name: b.name, pic: `/art/blessings/${b.slug}.webp`, tag: tag(b), text: b.text + '.' }))} />
 	</section>
 {/each}
-{#if !shown.length}<p>No blessing is all of that at once. Change one of the three choices.</p>{/if}
+{#if !shown.length}<p data-part>No blessing is all of that at once. Change one of the three choices.</p>{/if}
+</div>
 
 <style>
 	.combos { margin: 0; padding: 0; list-style: none; max-width: 46rem; }

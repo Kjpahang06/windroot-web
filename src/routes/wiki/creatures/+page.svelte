@@ -2,6 +2,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import Creatures from '#lib/wiki/Creatures.svelte';
+	import { settle } from '#lib/wiki/settle.ts';
 	import Secret from '#lib/wiki/Secret.svelte';
 	import { tint } from '#lib/wiki/words.ts';
 	import type { PageProps } from './$types';
@@ -24,6 +25,8 @@
 	const hidden = $derived(shown.filter((l) => l.secret));
 	const count = $derived(open.reduce((n, l) => n + l.creatures.length, 0));
 	const filtered = $derived(!!(word.trim() || land || hits));
+	let results = $state<HTMLElement>();
+	$effect.pre(() => { void shown; settle(results); });
 
 	// a link to one that hides in the secret land opens it
 	afterNavigate(({ to }) => {
@@ -32,7 +35,8 @@
 		if (data.lands.some((l) => l.secret && l.creatures.some((c) => c.slug === id))) secret = true;
 		setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: 'center' }), 60);
 	});
-	function clear() { word = land = hits = ''; }
+	// by keyboard, the button that goes away hands the focus back
+	function clear(e: MouseEvent) { word = land = hits = ''; if (!e.detail) document.getElementById('word')?.focus(); }
 </script>
 
 <svelte:head>
@@ -70,13 +74,17 @@
 			<option value="Wind">Those that shove</option>
 		</select>
 	</div>
-	{#if filtered}<button type="button" class="clear" onclick={clear}>Show all again</button>{/if}
 </div>
-<p class="count" aria-live="polite">{filtered ? `${count} of ${all}` : `${all}, and five more in a secret place`}</p>
+<div class="tally">
+	<p class="count" aria-live="polite">{filtered ? `${count} of ${all}` : `${all}, and five more in a secret place`}</p>
+	<button type="button" class={['plank small', { away: !filtered }]} onclick={clear}>Show all again</button>
+</div>
 
+<div class="results" bind:this={results}>
 {#each open as l (l.id)}{@render group(l)}{/each}
-{#if !count}<p>None here match. Try another word, or show all again.</p>{/if}
+{#if !count}<p data-part>None here match. Try another word, or show all again.</p>{/if}
 {#if hidden.length && !land}<Secret bind:open={secret}>{#each hidden as l (l.id)}{@render group(l)}{/each}</Secret>{/if}
+</div>
 
 <style>
 	h2 a { text-decoration: none; }

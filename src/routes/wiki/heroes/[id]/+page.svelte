@@ -96,7 +96,7 @@
 	.memory .soft { margin-top: 0.7rem; }
 	.outfits { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 224px), 1fr)); gap: 1.4rem 1.8rem; }
 	.outfits p { margin: 0; line-height: 1.4; }
-	.pic { position: relative; display: block; width: 100%; max-width: 336px; height: 208px; overflow: hidden; margin-bottom: 0.6rem; }
+	.pic { position: relative; display: block; width: 100%; max-width: 336px; height: 208px; overflow: hidden; margin-bottom: 0.6rem; background: var(--pine); }
 	.who { position: absolute; left: 50%; top: 0; margin-left: -112px; max-width: none; clip-path: none; }
 	.outfits li:first-child .who { clip-path: inset(0 1568px 208px 0); }
 	@media (max-width: 26rem) { .frame { width: 100%; } }
