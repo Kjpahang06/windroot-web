@@ -52,10 +52,10 @@
 </div>
 
 <style>
-	.table { position: relative; background: #081214; height: min(calc(100svh - 5rem), 56.25vw); min-height: 440px; display: grid; place-items: center; overflow: hidden; }
+	.table { position: relative; background: #081214; height: min(calc(100svh - var(--bar)), 56.25vw); min-height: 440px; display: grid; place-items: center; overflow: hidden; }
 	.table:focus { outline: 0; }
 	.table > * { grid-area: 1 / 1; }
-	iframe { position: absolute; inset: 0; margin: 0 auto; width: 100%; max-width: calc(max(100svh - 5rem, 440px) * 16 / 9); height: 100%; border: 0; display: block; background: #081214; opacity: 0; transition: opacity 350ms; }
+	iframe { position: absolute; inset: 0; margin: 0 auto; width: 100%; max-width: calc(max(100svh - var(--bar), 440px) * 16 / 9); height: 100%; border: 0; display: block; background: #081214; opacity: 0; transition: opacity 350ms; }
 	.here iframe { opacity: 1; }
 	img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% 60%; }
 	.table::after { content: ''; position: absolute; inset: 0; background: #07161ab0; pointer-events: none; transition: background 350ms; }

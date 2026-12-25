@@ -33,7 +33,7 @@
 
 {#if site.trailer}
 	<section class="film" aria-label="Trailer">
-		<Film src={site.trailer.src} poster={site.trailer.poster} name="Official trailer" note="With sound" />
+		<Film src={site.trailer.src} poster={site.trailer.poster} name="Official trailer" />
 	</section>
 {/if}
 

@@ -11,8 +11,8 @@
 {#if some}
 	<div class="wrap">
 		<h1>Trailers</h1>
-		{#if site.trailer}<Film src={site.trailer.src} poster={site.trailer.poster} name="Official trailer" note="The story, and what stands in its way." />{/if}
-		{#if site.gameplay}<Film src={site.gameplay.src} poster={site.gameplay.poster} name="Gameplay trailer" note="All sixteen heroes at work." />{/if}
+		{#if site.trailer}<Film src={site.trailer.src} poster={site.trailer.poster} name="Official trailer" />{/if}
+		{#if site.gameplay}<Film src={site.gameplay.src} poster={site.gameplay.poster} name="Gameplay trailer" />{/if}
 		<p class="on"><a class="plank" href="/play">Play in your browser</a></p>
 	</div>
 {:else}
@@ -29,7 +29,7 @@
 <style>
 	.wrap { max-width: 1240px; margin: 0 auto; padding: clamp(2rem, 5vw, 4rem) var(--edge) 5rem; display: grid; gap: 2.6rem; }
 	.on { margin: 0 0 0 -9px; }
-	.soon { position: relative; height: calc(100svh - 5rem); min-height: 520px; max-height: 1100px; overflow: hidden; }
+	.soon { position: relative; height: calc(100svh - var(--bar)); min-height: 520px; max-height: 1100px; overflow: hidden; }
 	.soon::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #071a2be0, #071a2b80 36%, transparent 62%); }
 	.soon div { position: absolute; z-index: 3; left: var(--edge); top: 50%; translate: 0 -50%; max-width: min(44vw, 34rem); text-shadow: 0 2px 0 #0b1f22; }
 	.soon p { font-size: var(--s1); line-height: 1.35; margin: 1.1rem 0 1.4rem; color: #fff6dc; }

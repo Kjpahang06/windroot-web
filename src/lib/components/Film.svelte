@@ -1,6 +1,6 @@
 <script lang="ts">
 	// A video that loads only when someone asks for it. Poster and video share one box, so nothing moves.
-	let { src, poster, name, note = '' }: { src: string; poster: string; name: string; note?: string } = $props();
+	let { src, poster, name }: { src: string; poster: string; name: string } = $props();
 	let on = $state(false);
 	let ready = $state(false); // there is a picture to show
 	let failed = $state(false);
@@ -28,7 +28,7 @@
 			</button>
 		{/if}
 	</div>
-	<figcaption><strong>{name}</strong><span role="status">{failed ? 'The video did not load. Check the connection and try again.' : note}</span></figcaption>
+	<figcaption><strong>{name}</strong><span role="status">{failed ? 'The video did not load. Check the connection and try again.' : ''}</span></figcaption>
 </figure>
 
 <style>

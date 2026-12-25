@@ -69,7 +69,7 @@
 	@media (max-width: 26rem) { nav a { font-size: 0.92rem; padding: 0.2rem 0; } }
 	@media (min-width: 64rem) {
 		.book { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); align-items: start; }
-		.cloth { position: sticky; top: 1.5rem; padding: 1.5rem 1.4rem 0 0; margin-right: -1px; }
+		.cloth { position: sticky; top: calc(var(--bar) + 0.6rem); padding: 1.5rem 1.4rem 0 0; margin-right: -1px; }
 		ul { display: block; margin-top: 1.6rem; }
 		li + li { margin-top: 5px; }
 		nav a { justify-items: start; text-align: left; padding: 0 1.1rem; margin-right: 0; font-size: 1.25rem; clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%); padding-left: 1.6rem; }

@@ -43,8 +43,8 @@
 
 <style>
 	.shot { position: relative; height: 100svh; min-height: 480px; display: grid; align-content: end; padding: 0 var(--edge) clamp(3rem, 12vh, 8rem); overflow: hidden; background: #0c1512; isolation: isolate; }
-	.shot:first-of-type { height: calc(100svh - 5.2rem); }
-	@media (max-width: 640px) { .shot:first-of-type { height: calc(100svh - 7rem); } }
+	.shot:first-of-type { height: calc(100svh - var(--bar)); }
+	@media (max-width: 640px) { .shot:first-of-type { height: calc(100svh - var(--bar)); } }
 	.paint { position: absolute; inset: 0; background-size: cover; background-position: 62% 100%; z-index: -1; }
 	.paint::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#0000 40%, #060d10e0); }
 	.dusk .paint::after { background: linear-gradient(#57305e70, #a0482c50 45%, #0d0a14ea); }
