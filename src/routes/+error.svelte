@@ -12,6 +12,6 @@
 
 <style>
 	section { position: relative; isolation: isolate; min-height: 72svh; display: grid; align-content: center; justify-items: start; padding: 3rem var(--edge); }
-	.paint { position: absolute; inset: 0; z-index: -1; background: linear-gradient(#0a1512a0, #0a1512e0), url(/art/lands/frostpine.webp) 50% 100% / cover; }
+	.paint { position: absolute; inset: 0; z-index: -1; background: linear-gradient(#0a1512a0, #0a1512e0), url(/art/lands/frostpine.webp) 50% 100% / cover #0a1512; }
 	h1 { margin-bottom: 0.8rem; }
 </style>
