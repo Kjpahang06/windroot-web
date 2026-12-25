@@ -1,0 +1,152 @@
+[
+	{
+		"slug": "seed-pouch",
+		"name": "Seed Pouch",
+		"rarity": "Common",
+		"text": "+25 max health"
+	},
+	{
+		"slug": "whetstone",
+		"name": "Whetstone",
+		"rarity": "Common",
+		"text": "Deal 15% more damage"
+	},
+	{
+		"slug": "wind-chime",
+		"name": "Wind Chime",
+		"rarity": "Common",
+		"text": "Each wind shift gives 15 Gale"
+	},
+	{
+		"slug": "feather-charm",
+		"name": "Feather Charm",
+		"rarity": "Common",
+		"text": "Dash recharges 25% faster"
+	},
+	{
+		"slug": "amber-heart",
+		"name": "Amber Heart",
+		"rarity": "Rare",
+		"text": "Heal 10% when you enter a room"
+	},
+	{
+		"slug": "lucky-acorn",
+		"name": "Lucky Acorn",
+		"rarity": "Rare",
+		"text": "Blessing choices show 4 instead of 3"
+	},
+	{
+		"slug": "coin-purse",
+		"name": "Coin Purse",
+		"rarity": "Common",
+		"text": "50% more gold"
+	},
+	{
+		"slug": "root-boots",
+		"name": "Root Boots",
+		"rarity": "Common",
+		"text": "Knocked back half as far"
+	},
+	{
+		"slug": "ember-stone",
+		"name": "Ember Stone",
+		"rarity": "Common",
+		"text": "Attacks have a 15% chance to burn"
+	},
+	{
+		"slug": "frost-pendant",
+		"name": "Frost Pendant",
+		"rarity": "Common",
+		"text": "Skill hits have a 25% chance to chill"
+	},
+	{
+		"slug": "spore-sac",
+		"name": "Spore Sac",
+		"rarity": "Rare",
+		"text": "Kills poison enemies close by"
+	},
+	{
+		"slug": "storm-shard",
+		"name": "Storm Shard",
+		"rarity": "Rare",
+		"text": "Every 8th hit zaps the nearest enemy"
+	},
+	{
+		"slug": "gale-lens",
+		"name": "Gale Lens",
+		"rarity": "Common",
+		"text": "Gale fills 25% faster"
+	},
+	{
+		"slug": "ancient-bark",
+		"name": "Ancient Bark",
+		"rarity": "Rare",
+		"text": "Start every room with bark that blocks one hit"
+	},
+	{
+		"slug": "hourglass-sap",
+		"name": "Hourglass Sap",
+		"rarity": "Rare",
+		"text": "Ultimate charges 30% faster"
+	},
+	{
+		"slug": "twin-leaf",
+		"name": "Twin Leaf",
+		"rarity": "Epic",
+		"text": "Survive one fatal hit this run"
+	},
+	{
+		"slug": "shrine-bell",
+		"name": "Shrine Bell",
+		"rarity": "Common",
+		"text": "Shops are 15% cheaper"
+	},
+	{
+		"slug": "thorn-collar",
+		"name": "Thorn Collar",
+		"rarity": "Common",
+		"text": "Enemies that hit you take 6 damage"
+	},
+	{
+		"slug": "glass-wing",
+		"name": "Glass Wing",
+		"rarity": "Rare",
+		"text": "Move 12% faster"
+	},
+	{
+		"slug": "wayfinders-map",
+		"name": "Wayfinder's Map",
+		"rarity": "Common",
+		"text": "Campfires heal 25% more"
+	},
+	{
+		"slug": "hunters-mark",
+		"name": "Hunter's Mark",
+		"rarity": "Epic",
+		"text": "Elites and bosses take 20% more damage"
+	},
+	{
+		"slug": "mossy-shell",
+		"name": "Mossy Shell",
+		"rarity": "Epic",
+		"text": "Take 15% less damage"
+	},
+	{
+		"slug": "kite-string",
+		"name": "Kite String",
+		"rarity": "Rare",
+		"text": "The wind bends your shots 50% more"
+	},
+	{
+		"slug": "rootlight-ember",
+		"name": "Rootlight Ember",
+		"rarity": "Rare",
+		"text": "25% more Rootlight at the end of the run"
+	},
+	{
+		"slug": "echo-shell",
+		"name": "Echo Shell",
+		"rarity": "Epic",
+		"text": "Your first skill has a 25% chance to recharge at once"
+	}
+]

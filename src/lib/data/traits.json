@@ -1,0 +1,122 @@
+[
+	{
+		"slug": "featherborn",
+		"name": "Featherborn",
+		"benefit": "Two dashes in a row",
+		"cost": "Knocked back 20% further"
+	},
+	{
+		"slug": "deep-roots",
+		"name": "Deep Roots",
+		"benefit": "The wind never slows you",
+		"cost": "The wind never speeds you up either"
+	},
+	{
+		"slug": "stormtouched",
+		"name": "Stormtouched",
+		"benefit": "Every 5th hit chains lightning",
+		"cost": "The wind shifts twice as often"
+	},
+	{
+		"slug": "hollow-heart",
+		"name": "Hollow Heart",
+		"benefit": "Skills recharge 40% faster",
+		"cost": "40% less health"
+	},
+	{
+		"slug": "greedy-sap",
+		"name": "Greedy Sap",
+		"benefit": "Twice the gold",
+		"cost": "Shop prices +50%"
+	},
+	{
+		"slug": "last-leaf",
+		"name": "Last Leaf",
+		"benefit": "Survive one fatal hit per biome",
+		"cost": "Healing is halved"
+	},
+	{
+		"slug": "glass-seed",
+		"name": "Glass Seed",
+		"benefit": "Deal 30% more damage",
+		"cost": "Take 30% more damage"
+	},
+	{
+		"slug": "tailwind-born",
+		"name": "Tailwind Born",
+		"benefit": "The wind speeds you up twice as much",
+		"cost": "It slows you twice as much too"
+	},
+	{
+		"slug": "stormcaller",
+		"name": "Stormcaller",
+		"benefit": "Gale fills 50% faster",
+		"cost": "The wind shifts 50% more often"
+	},
+	{
+		"slug": "thorned-hide",
+		"name": "Thorned Hide",
+		"benefit": "Enemies that hit you take 8 damage",
+		"cost": "Healing is 25% weaker"
+	},
+	{
+		"slug": "rootbound",
+		"name": "Rootbound",
+		"benefit": "30% more health",
+		"cost": "Dash recharges 40% slower"
+	},
+	{
+		"slug": "quickened-sap",
+		"name": "Quickened Sap",
+		"benefit": "Skills recharge 20% faster",
+		"cost": "Your ultimate needs 30% more charge"
+	},
+	{
+		"slug": "ember-heart",
+		"name": "Ember Heart",
+		"benefit": "Your attacks set enemies alight",
+		"cost": "15% less health"
+	},
+	{
+		"slug": "frost-veins",
+		"name": "Frost Veins",
+		"benefit": "Your skills chill what they hit",
+		"cost": "You move 8% slower"
+	},
+	{
+		"slug": "pollen-lungs",
+		"name": "Pollen Lungs",
+		"benefit": "Every kill heals 2",
+		"cost": "Each biome starts with 20% of your health gone"
+	},
+	{
+		"slug": "wandering-seed",
+		"name": "Wandering Seed",
+		"benefit": "Always three paths to choose from",
+		"cost": "No shops appear"
+	},
+	{
+		"slug": "echoing-steps",
+		"name": "Echoing Steps",
+		"benefit": "Dashing leaves an echo that bursts",
+		"cost": "Dashes are 20% shorter"
+	},
+	{
+		"slug": "hoarder",
+		"name": "Hoarder",
+		"benefit": "Start each run with 75 gold",
+		"cost": "Elites drop no gold"
+	},
+	{
+		"slug": "swiftroot",
+		"name": "Swiftroot",
+		"benefit": "Move 15% faster",
+		"cost": "20% less health"
+	},
+	{
+		"slug": "gale-hunger",
+		"name": "Gale Hunger",
+		"benefit": "A full Gale meter gives 25% more damage",
+		"cost": "Walking upwind no longer fills Gale"
+	}
+]

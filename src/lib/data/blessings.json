@@ -1,0 +1,338 @@
+[
+	{
+		"slug": "tailwind-edge",
+		"name": "Tailwind Edge",
+		"element": "Wind",
+		"rarity": "Common",
+		"skill": "Attack",
+		"text": "Every third attack also throws a wind slash that the wind carries"
+	},
+	{
+		"slug": "cyclone-cut",
+		"name": "Cyclone Cut",
+		"element": "Wind",
+		"rarity": "Rare",
+		"skill": "Skill 1",
+		"text": "Your first skill happens three times, fanned out"
+	},
+	{
+		"slug": "thorn-lane",
+		"name": "Thorn Lane",
+		"element": "Root",
+		"rarity": "Common",
+		"skill": "Skill 2",
+		"text": "Thorns grow where your second skill went, hurting and slowing enemies"
+	},
+	{
+		"slug": "bark-skin",
+		"name": "Bark Skin",
+		"element": "Root",
+		"rarity": "Common",
+		"skill": "Dash",
+		"text": "After a dash, bark blocks the next hit for 1.5 s"
+	},
+	{
+		"slug": "ember-edge",
+		"name": "Ember Edge",
+		"element": "Ember",
+		"rarity": "Common",
+		"skill": "Attack",
+		"text": "Attacks set enemies alight; fire jumps to the next enemy downwind"
+	},
+	{
+		"slug": "cinder-crescent",
+		"name": "Cinder Crescent",
+		"element": "Ember",
+		"rarity": "Rare",
+		"skill": "Skill 1",
+		"text": "Your first skill leaves fire on the ground"
+	},
+	{
+		"slug": "frostbite",
+		"name": "Frostbite",
+		"element": "Frost",
+		"rarity": "Common",
+		"skill": "Skills",
+		"text": "Skill hits chill (slow); three chills freeze"
+	},
+	{
+		"slug": "glacial-burst",
+		"name": "Glacial Burst",
+		"element": "Frost",
+		"rarity": "Rare",
+		"skill": "Ultimate",
+		"text": "When your ultimate ends, everything near you freezes for 2 s"
+	},
+	{
+		"slug": "puffball",
+		"name": "Puffball",
+		"element": "Spore",
+		"rarity": "Common",
+		"skill": "Kills",
+		"text": "Enemies you kill burst into a poison cloud that drifts downwind"
+	},
+	{
+		"slug": "mycelium",
+		"name": "Mycelium",
+		"element": "Spore",
+		"rarity": "Rare",
+		"skill": "Skill 2",
+		"text": "Three mushrooms sprout where your second skill went, then explode"
+	},
+	{
+		"slug": "static-dash",
+		"name": "Static Dash",
+		"element": "Storm",
+		"rarity": "Common",
+		"skill": "Dash",
+		"text": "Dashing zaps enemies near your path"
+	},
+	{
+		"slug": "thunderclap",
+		"name": "Thunderclap",
+		"element": "Storm",
+		"rarity": "Rare",
+		"skill": "Attack",
+		"text": "Every third attack calls lightning on an enemy it struck"
+	},
+	{
+		"slug": "gale-mantle",
+		"name": "Gale Mantle",
+		"element": "Wind",
+		"rarity": "Rare",
+		"skill": "Dash",
+		"text": "Dashing blows away enemy shots near you"
+	},
+	{
+		"slug": "zephyr-step",
+		"name": "Zephyr Step",
+		"element": "Wind",
+		"rarity": "Common",
+		"skill": "Dash",
+		"text": "After a dash, your next attack also bursts a ring of wind"
+	},
+	{
+		"slug": "crosswind",
+		"name": "Crosswind",
+		"element": "Wind",
+		"rarity": "Epic",
+		"skill": "Skill 2",
+		"text": "Your second skill turns the wind to blow where you aimed"
+	},
+	{
+		"slug": "tornado",
+		"name": "Tornado",
+		"element": "Wind",
+		"rarity": "Legendary",
+		"skill": "Ultimate",
+		"text": "Your ultimate also sends a tornado drifting downwind that drags enemies in"
+	},
+	{
+		"slug": "heart-of-the-storm",
+		"name": "Heart of the Storm",
+		"element": "Wind",
+		"rarity": "Mythic",
+		"skill": "Wind",
+		"text": "Every wind shift throws eight wind slashes out from you"
+	},
+	{
+		"slug": "ironwood",
+		"name": "Ironwood",
+		"element": "Root",
+		"rarity": "Common",
+		"skill": "Stand still",
+		"text": "Stand still for a second to grow bark that blocks the next hit"
+	},
+	{
+		"slug": "grasping-roots",
+		"name": "Grasping Roots",
+		"element": "Root",
+		"rarity": "Rare",
+		"skill": "Attack",
+		"text": "Every third attack roots what it hits for a second"
+	},
+	{
+		"slug": "sap-spring",
+		"name": "Sap Spring",
+		"element": "Root",
+		"rarity": "Common",
+		"skill": "Kills",
+		"text": "Kills sometimes drop a healing leaf"
+	},
+	{
+		"slug": "living-wall",
+		"name": "Living Wall",
+		"element": "Root",
+		"rarity": "Epic",
+		"skill": "Skill 2",
+		"text": "Your second skill also raises a wall of posts where it ends"
+	},
+	{
+		"slug": "elder-grove",
+		"name": "Elder Grove",
+		"element": "Root",
+		"rarity": "Mythic",
+		"skill": "Ultimate",
+		"text": "When your ultimate ends, three cracked trees grow around you, ready to fell"
+	},
+	{
+		"slug": "kindling",
+		"name": "Kindling",
+		"element": "Ember",
+		"rarity": "Common",
+		"skill": "Burn",
+		"text": "Burns last 2 s longer and burn 50% hotter"
+	},
+	{
+		"slug": "heat-haze",
+		"name": "Heat Haze",
+		"element": "Ember",
+		"rarity": "Rare",
+		"skill": "Dash",
+		"text": "Dashing leaves fire along your path"
+	},
+	{
+		"slug": "flashpoint",
+		"name": "Flashpoint",
+		"element": "Ember",
+		"rarity": "Epic",
+		"skill": "Kills",
+		"text": "Burning enemies explode when they die"
+	},
+	{
+		"slug": "wildfire",
+		"name": "Wildfire",
+		"element": "Ember",
+		"rarity": "Legendary",
+		"skill": "Skill 1",
+		"text": "Everything your first skill hits catches fire"
+	},
+	{
+		"slug": "phoenix-feather",
+		"name": "Phoenix Feather",
+		"element": "Ember",
+		"rarity": "Mythic",
+		"skill": "Death",
+		"text": "Once per biome, rise from a fatal hit in a burst of flame"
+	},
+	{
+		"slug": "rime-ward",
+		"name": "Rime Ward",
+		"element": "Frost",
+		"rarity": "Common",
+		"skill": "Hurt",
+		"text": "When you are hit, enemies near you are chilled"
+	},
+	{
+		"slug": "shatter-point",
+		"name": "Shatter Point",
+		"element": "Frost",
+		"rarity": "Rare",
+		"skill": "Frozen",
+		"text": "Frozen enemies take 50% more damage"
+	},
+	{
+		"slug": "cold-snap",
+		"name": "Cold Snap",
+		"element": "Frost",
+		"rarity": "Common",
+		"skill": "Dash",
+		"text": "Dashing chills enemies near your path"
+	},
+	{
+		"slug": "hailstorm",
+		"name": "Hailstorm",
+		"element": "Frost",
+		"rarity": "Epic",
+		"skill": "Ultimate",
+		"text": "When your ultimate ends, hail falls around you"
+	},
+	{
+		"slug": "glacier-heart",
+		"name": "Glacier Heart",
+		"element": "Frost",
+		"rarity": "Mythic",
+		"skill": "Every 8 s",
+		"text": "A frost nova freezes enemies close to you every 8 seconds"
+	},
+	{
+		"slug": "spore-trail",
+		"name": "Spore Trail",
+		"element": "Spore",
+		"rarity": "Common",
+		"skill": "Move",
+		"text": "Walking leaves puffs of poison behind you"
+	},
+	{
+		"slug": "toxic-bloom",
+		"name": "Toxic Bloom",
+		"element": "Spore",
+		"rarity": "Rare",
+		"skill": "Poison",
+		"text": "Poison spreads from enemy to enemy"
+	},
+	{
+		"slug": "fungal-ally",
+		"name": "Fungal Ally",
+		"element": "Spore",
+		"rarity": "Epic",
+		"skill": "Skill 1",
+		"text": "Your first skill also sprouts a walking mushroom that fights for you"
+	},
+	{
+		"slug": "rot",
+		"name": "Rot",
+		"element": "Spore",
+		"rarity": "Common",
+		"skill": "Poison",
+		"text": "Poison does twice the damage"
+	},
+	{
+		"slug": "grand-mycelium",
+		"name": "Grand Mycelium",
+		"element": "Spore",
+		"rarity": "Mythic",
+		"skill": "Kills",
+		"text": "Every kill sprouts a mushroom that explodes a moment later"
+	},
+	{
+		"slug": "static-charge",
+		"name": "Static Charge",
+		"element": "Storm",
+		"rarity": "Common",
+		"skill": "Hits",
+		"text": "Every 10th hit releases a burst of lightning around you"
+	},
+	{
+		"slug": "ball-lightning",
+		"name": "Ball Lightning",
+		"element": "Storm",
+		"rarity": "Rare",
+		"skill": "Skill 1",
+		"text": "Your first skill also releases a slow ball of lightning that zaps nearby enemies"
+	},
+	{
+		"slug": "overcharge",
+		"name": "Overcharge",
+		"element": "Storm",
+		"rarity": "Epic",
+		"skill": "Crits",
+		"text": "Critical hits chain lightning to two more enemies"
+	},
+	{
+		"slug": "thunderstep",
+		"name": "Thunderstep",
+		"element": "Storm",
+		"rarity": "Common",
+		"skill": "Dash",
+		"text": "The end of a dash calls lightning on the nearest enemy"
+	},
+	{
+		"slug": "eye-of-thunder",
+		"name": "Eye of Thunder",
+		"element": "Storm",
+		"rarity": "Mythic",
+		"skill": "Ultimate",
+		"text": "Your ultimate also calls a storm of lightning on enemies around you for 5 s"
+	}
+]

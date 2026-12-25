@@ -1,0 +1,74 @@
+[
+	{
+		"name": "The goal",
+		"tag": "Start here",
+		"text": "Carry the Windroot seed through four wild places to the World Tree. Each one is a short path of rooms with an elder at the end.\n\nIf you fall, the run ends but your Rootlight stays. Spend it at the World Tree on new classes and a stronger tree.",
+		"pic": "MenuNewRun"
+	},
+	{
+		"name": "Fighting",
+		"tag": "Keys and buttons",
+		"text": "Move: WASD\nAim: Mouse\nAttack: Left click\nSkills: Right click, E\nUltimate, once charged: R\nDash: Space\nUse things: F\nTurn the camera: T\nZoom: Mouse wheel\n\nNothing can hurt you during a dash. A mark on the ground always warns you before an attack.",
+		"pic": "GateFight"
+	},
+	{
+		"name": "The wind",
+		"tag": "It decides more than you do",
+		"text": "The compass shows where the wind blows. It turns every so often.\n\nWith the wind behind you, you move and dash farther and your shots fly faster. Against it you are slower. Enemy shots ride the wind too.",
+		"pic": "TailwindBorn"
+	},
+	{
+		"name": "Gale",
+		"tag": "Turn the wind yourself",
+		"text": "Hits fill the Gale meter, and so does walking against the wind. When it is full, press G: time slows, and you choose where the wind blows.",
+		"pic": "PowerGale"
+	},
+	{
+		"name": "Growing stronger",
+		"tag": "During a run",
+		"text": "After each fight, pick a blessing. Chests hold relics, shops sell, and campfires heal.\n\nAfter the second and the third elder, one of your skills evolves.",
+		"pic": "MenuTree"
+	},
+	{
+		"name": "Combos",
+		"tag": "Blessings of two elements",
+		"text": "Ember and Spore: burning, poisoned enemies explode.\n\nFrost and Storm: lightning shatters what is frozen.\n\nRoot and Ember: your roots and thorns burn.\n\nWind and any of Ember, Frost or Spore: your element areas grow wider.",
+		"pic": "StormShard"
+	},
+	{
+		"name": "Power-ups",
+		"tag": "Dropped by fallen enemies",
+		"text": "Might: you hit harder.\n\nHaste: you move and strike faster.\n\nWard: a shell that takes the next blows.\n\nGale: the meter fills at once.\n\nThey last a few seconds. Elites always drop one.",
+		"pic": "PowerMight"
+	},
+	{
+		"name": "The road",
+		"tag": "What a gate can lead to",
+		"text": "A fight, an elite, a chest, a shop or a campfire. The gate shows which.\n\nAt the start of each new place you choose where the wind goes. You will not see the other ways on this run.\n\nYour run is saved at every gate. Stop whenever you like.",
+		"pic": "WayfinderMap"
+	},
+	{
+		"name": "Elites",
+		"tag": "The ones with a ring under them",
+		"text": "Tougher, slower to push, and worth it: they leave crowns, a power-up and a relic to choose.",
+		"pic": "GateElite"
+	},
+	{
+		"name": "Story mode",
+		"tag": "The whole tale, in eleven chapters",
+		"text": "Start here if you are new. Each chapter is one place, with people to meet, something to decide, and an elder at the end. Play it with any hero you have woken.\n\nThree stars for each: finish it, do it in under 8 minutes, and be hit fewer than 12 times. Talking does not count.",
+		"pic": "MenuCodex"
+	},
+	{
+		"name": "The seed",
+		"tag": "What you carry",
+		"text": "Every elder you beat gives the seed a breath. It grows, and the breath gives you a small power until the run ends.\n\nAfter the fourth elder you walk to the World Tree yourself. Stand at its foot and plant the seed.",
+		"pic": "WanderingSeed"
+	},
+	{
+		"name": "The Training Grove",
+		"tag": "Nothing here can be lost",
+		"text": "Any class, even one you have not woken yet, against straw or against anything you have already met. The board in the grove changes everything.",
+		"pic": "MenuGrove"
+	}
+]

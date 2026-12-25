@@ -1,0 +1,132 @@
+[
+	{
+		"id": "bellows",
+		"name": "Old Bellows",
+		"land": "canopy",
+		"note": "The eldest of the nine, and the largest. Old Bellows grew at the edge of the canopy, where the wind came in from the sea, and he learned to breathe with it. When the world went quiet he filled his chest and did not let go. The leaves near him still move. Nothing else in the forest does.",
+		"first": "Another one, with that seed. Oh, little one. Put it down. Please put it down.",
+		"always": "Hold your breath, now. It is easier if we both do.",
+		"hp": 900,
+		"breath": [
+			"Deep Lungs",
+			"Your Gale fills 25% faster"
+		]
+	},
+	{
+		"id": "cirrus",
+		"name": "Cirrus Colossus",
+		"land": "skyreach",
+		"note": "Cirrus grew on the highest cliff and kept growing. When there was no more cliff he went on without it. The islands are what he lifted by accident. He talks to everyone as if from far away, and he is usually right about how far.",
+		"first": "You are very low down. Everything is, from here. Are you the one who takes it back?",
+		"always": "Do not look at the ground. It only wants you to.",
+		"hp": 1150,
+		"breath": [
+			"High Air",
+			"You move 8% faster"
+		]
+	},
+	{
+		"id": "scorch",
+		"name": "Scorchbellow",
+		"land": "emberwood",
+		"note": "When the wind stopped, the winters did not. Scorchbellow set herself alight so that the others would have somewhere to walk to. She thought it would be for one night. The forest around her has burned and grown and burned so often that the trees now sprout already black.",
+		"first": "Warm your hands first. You look like you have come a long way to do something stupid.",
+		"always": "Closer. I cannot see you properly any more.",
+		"hp": 1400,
+		"breath": [
+			"The Kept Flame",
+			"+15 max health"
+		]
+	},
+	{
+		"id": "hoar",
+		"name": "Hoarbreath",
+		"land": "frostpine",
+		"note": "Hoarbreath believes that the kindest thing in the world is a long sleep, and that the second kindest is a closed window. He breathes out once every winter. The hollow is full of travellers who only sat down for a moment, each with a blanket of snow folded neatly at the corners.",
+		"first": "Shut the door behind you. You are letting the warm in.",
+		"always": "Lie down. The snow is softer than it looks.",
+		"hp": 1700,
+		"breath": [
+			"A Closed Window",
+			"You take 8% less damage"
+		]
+	},
+	{
+		"id": "drowned",
+		"name": "The Drowned Bloom",
+		"land": "mangrove",
+		"note": "The youngest of the nine. She was still a bud when the world went quiet, and she has bloomed only once, under water, where it would not be seen. The mangrove closed over her. Every spore that drifts here is a word that she nearly said.",
+		"first": "You found my root. She told me that nobody would. She told me such a lot of things.",
+		"always": "Do not shout. It carries over the water, and she would hear.",
+		"hp": 1800,
+		"breath": [
+			"Told",
+			"Healing is 25% stronger"
+		]
+	},
+	{
+		"id": "tidemother",
+		"name": "Maelis, the Tidemother",
+		"land": "coast",
+		"note": "Maelis sang, and the sea came to hear. The people of the coast set their nets by her voice. They say that on the last evening she sang one long low note, the water went out much too far, and nobody has slept well there since. She keeps the shells of everyone who went looking for it.",
+		"first": "The water told me that someone was coming. It did not say that you would be so young.",
+		"always": "Come in, then. Take off your shoes.",
+		"hp": 900,
+		"breath": [
+			"The Long Note",
+			"Winning a fight heals 6% of your health"
+		]
+	},
+	{
+		"id": "serpent",
+		"name": "Sirocco, the Buried Serpent",
+		"land": "dunes",
+		"note": "There were nine hundred orchards here, and one gardener as long as the river. When his share of the wind came he had nowhere to put it down, because everything near him was in blossom. So he took it underground. The orchards died anyway. He has been swimming beneath them ever since, looking for a root that is still wet.",
+		"first": "Quiet. Walk quiet. I had a garden here.",
+		"always": "I will be under you. I am sorry. I am under everything.",
+		"hp": 1100,
+		"breath": [
+			"The Hot Part",
+			"You deal 8% more damage"
+		]
+	},
+	{
+		"id": "choir",
+		"name": "Murmur, the Blind Choir",
+		"land": "caverns",
+		"note": "Murmur is not one mushroom but some forty thousand, and it does not remember which of them was first. It has no eyes, because there was never anything down there to look at. It sings to find the walls. If there is a gap in the song, somebody is standing in it.",
+		"first": "wind wind wind wind",
+		"always": "do not move. do not move. we will find you if you move",
+		"hp": 1400,
+		"breath": [
+			"Forty Thousand",
+			"Your skills come back 10% sooner"
+		]
+	},
+	{
+		"id": "miller",
+		"name": "The Miller King",
+		"land": "ruins",
+		"note": "He was a tree, once. Then people came who needed bread, and he let them cut a door in him, and a stair, and put sails where his branches were. He was so proud. When the breath came to him to keep, he locked it in the millstones and hung up a crown. The people waited a year for the wind. Then they left, one cart at a time.",
+		"first": "Hat off in my house. You have come for the wind? So did everyone. I ground it for them. They did not say thank you.",
+		"always": "Mind the sails. They do not mind you.",
+		"hp": 1250,
+		"breath": [
+			"Ground Small",
+			"Your ultimate fills 20% faster"
+		]
+	},
+	{
+		"id": "ophelle",
+		"name": "Ophelle, the Unwaking",
+		"land": "blossom",
+		"note": "Nobody counts her with the nine. There was a dance in the gardens on the last evening, and Ophelle danced longer than anybody, and fell asleep on her feet. Then the wind stopped. The guests went home. The petals of nine hundred orchards came down here with nobody to sweep them up. She has not opened her eyes since, except to strike, and she does not know that she does it.",
+		"first": "One more dance. The lanterns are still lit. Is it not a lovely evening?",
+		"always": "Hush. You will wake the lady.",
+		"hp": 1200,
+		"breath": [
+			"One More Dance",
+			"Your dash comes back 15% sooner"
+		]
+	}
+]

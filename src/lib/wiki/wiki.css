@@ -1,0 +1,30 @@
+/* The book: parchment on the dark of the pine wood, its chapters marked by strips of cloth. */
+.wiki { --ink: #33211a; --ink-soft: #5d4636; --rule: #c3ae7c; --step: 6px; background: var(--night); padding: clamp(1rem, 3vw, 2.6rem) clamp(0px, 3vw, 3rem) 4rem; }
+.wiki .book { max-width: 76rem; margin: 0 auto; }
+.wiki .page {
+	min-width: 0; background: var(--parch); color: var(--ink); padding: clamp(1.4rem, 4vw, 3.2rem) clamp(1rem, 4.4vw, 3.6rem) clamp(2rem, 5vw, 4rem);
+	clip-path: polygon(0 calc(var(--step) * 2), var(--step) calc(var(--step) * 2), var(--step) var(--step), calc(var(--step) * 2) var(--step), calc(var(--step) * 2) 0, calc(100% - var(--step) * 2) 0, calc(100% - var(--step) * 2) var(--step), calc(100% - var(--step)) var(--step), calc(100% - var(--step)) calc(var(--step) * 2), 100% calc(var(--step) * 2), 100% calc(100% - var(--step) * 2), calc(100% - var(--step)) calc(100% - var(--step) * 2), calc(100% - var(--step)) calc(100% - var(--step)), calc(100% - var(--step) * 2) calc(100% - var(--step)), calc(100% - var(--step) * 2) 100%, calc(var(--step) * 2) 100%, calc(var(--step) * 2) calc(100% - var(--step)), var(--step) calc(100% - var(--step)), var(--step) calc(100% - var(--step) * 2), 0 calc(100% - var(--step) * 2));
+}
+.wiki .page h1 { font-size: clamp(2.2rem, 1.7rem + 2.2vw, 3.4rem); }
+.wiki .page h2 { font-size: clamp(1.6rem, 1.4rem + 0.9vw, 2.1rem); margin: 2.6rem 0 0.9rem; }
+.wiki .page h3 { font-size: 1.35rem; }
+.wiki .page a { color: var(--wax); }
+.wiki .lead { font-size: 1.35rem; line-height: 1.45; margin-top: 0.8rem; }
+.wiki .soft { color: var(--ink-soft); }
+.wiki :focus-visible { outline-color: var(--wax); }
+.wiki .cloth :focus-visible, .wiki .foot :focus-visible { outline-color: var(--gold); }
+.wiki .quote { font-style: italic; font-size: 1.35rem; line-height: 1.4; margin: 0; }
+.wiki .twig { display: block; width: 384px; height: 64px; max-width: none; margin: 2.2rem 0 -1.2rem -0.5rem; image-rendering: pixelated; }
+@media (max-width: 30rem) { .wiki .twig { width: 192px; height: 32px; } }
+.wiki .turn { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 2rem; margin-top: 3rem; padding-top: 1rem; border-top: 2px solid var(--rule); }
+.wiki .turn a { display: inline-flex; align-items: center; min-height: 44px; font: 700 1.25rem / 1.2 var(--head); }
+.wiki .turn a:last-child { margin-left: auto; text-align: right; }
+.wiki .filters { display: flex; flex-wrap: wrap; align-items: end; gap: 0.9rem 1.2rem; margin: 1.6rem 0 0.6rem; }
+.wiki .filters label, .wiki .filters legend { font-weight: 700; display: block; margin-bottom: 0.25rem; padding: 0; }
+.wiki select, .wiki .field { height: 2.9rem; padding: 0 2.2rem 0 0.7rem; font: 400 1.1rem var(--body); color: var(--ink); border: 2px solid var(--bark); border-radius: 0; background: #f6eed5; appearance: none; max-width: 100%; }
+.wiki select { background: #f6eed5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' shape-rendering='crispEdges'%3E%3Cpath fill='%233d261b' d='M0 0h10v2H8v2H6v2H4V4H2V2H0z'/%3E%3C/svg%3E") right 0.7rem center / 15px 9px no-repeat; }
+.wiki .field { padding-right: 0.7rem; }
+.wiki .count { margin: 0.4rem 0 1.4rem; color: var(--ink-soft); }
+.wiki .clear { border: 0; background: none; padding: 0 0.2rem; min-height: 44px; color: var(--wax); font-weight: 700; text-decoration: underline; text-underline-offset: 0.18em; }
+.wiki [id] { scroll-margin-top: 1.2rem; }
+.wiki li[data-found] { background: #f3bd5566; box-shadow: 0 0 0 0.6rem #f3bd5566; }

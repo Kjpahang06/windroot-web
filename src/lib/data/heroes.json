@@ -1,0 +1,722 @@
+[
+	{
+		"id": "galeblade",
+		"name": "Galeblade",
+		"role": "Melee",
+		"summary": "Sword combos. Crit right after a downwind dash.",
+		"cost": 0,
+		"color": "#80FFF2",
+		"how": "Dash with the wind, then strike at once: that first hit always lands twice as hard.",
+		"tip": "Watch the leaf at the top. Fight so that the wind blows at your enemy, not at you.",
+		"wait": [
+			5,
+			7
+		],
+		"skills": [
+			"Crescent Cut",
+			"Slipstream",
+			"Eye of the Storm"
+		],
+		"moves": [
+			"Three sword cuts. The third is the heaviest and pushes back.",
+			"A flying blade that goes through everything in its way. The wind bends it.",
+			"Rush through enemies and leave a lane of fast air for 3 s. You run faster in it, and enemies are pushed along.",
+			"A storm round you for 4 s. It drags enemies in, cuts them, and bursts at the end."
+		],
+		"person": "Sells kites. Waiting for a red one to come down",
+		"memory": "I was a kite maker's daughter. That is the whole of it, really. When the wind stopped, nobody needed a kite, and my father sat down in the shop and began to mend ones that were not broken.",
+		"evo": [
+			[
+				"Twin Crescents",
+				"Crescent Cut also fires a second wave behind you"
+			],
+			[
+				"Jetstream",
+				"Slipstream's lane lasts twice as long, is twice as wide and 50% faster"
+			],
+			[
+				"Hurricane",
+				"Eye of the Storm is 60% wider and its burst hits twice as hard"
+			]
+		],
+		"answers": [
+			"I only want one gust. Then I will go.",
+			"I have the balance wrong, but I hit what I aim at."
+		]
+	},
+	{
+		"id": "rootwarden",
+		"name": "Rootwarden",
+		"role": "Tank",
+		"summary": "Stand still to grow armor. Roots enemies and raises walls.",
+		"cost": 60,
+		"color": "#B2E673",
+		"how": "Stand still and bark grows on you, up to five layers. Each one takes away 10% of the damage. Walking sheds it.",
+		"tip": "Let them come to you. Stop, take the hit on the bark, and answer with the maul.",
+		"wait": [
+			6,
+			9
+		],
+		"skills": [
+			"Root Snare",
+			"Timber Wall",
+			"Ancient Awakens"
+		],
+		"moves": [
+			"A slow, wide maul. The heaviest blows of any hero.",
+			"Roots burst out in a line and hold everyone they catch for 1.6 s.",
+			"Raise a wall of logs for 6 s. It stops enemies, chargers and shots.",
+			"Grow huge for 7 s. You are tougher, and every swing shakes the ground all round you."
+		],
+		"person": "Was given a seed once, and grew roots instead",
+		"memory": "I was planted. That is not a way of speaking. There was a man, and he died standing up, and I grew where he was. I have his patience, and some of his teeth.",
+		"evo": [
+			[
+				"Strangling Roots",
+				"Rooted enemies take 6 damage a second while held"
+			],
+			[
+				"Bramble Wall",
+				"Timber Wall lasts 10 s and hurts enemies that touch it"
+			],
+			[
+				"Elder Titan",
+				"Ancient Awakens lasts 11 s and every slam roots what it hits"
+			]
+		],
+		"answers": [
+			"I can stand here longer than you can.",
+			"I was planted. I know what it is to be told where to stay."
+		]
+	},
+	{
+		"id": "cinderwitch",
+		"name": "Cinder Witch",
+		"role": "Mage",
+		"summary": "Fire that spreads downwind. Lobbed seeds and lanes of flame.",
+		"cost": 80,
+		"color": "#FF994C",
+		"how": "Everything you hit burns, and the fire jumps to the next enemy downwind.",
+		"tip": "Light the one the wind blows from. The rest will catch fire by themselves.",
+		"wait": [
+			5,
+			8
+		],
+		"skills": [
+			"Ember Seed",
+			"Flame Lane",
+			"Wildfire Waltz"
+		],
+		"moves": [
+			"Bolts of fire that the wind bends. Every third one is bigger.",
+			"Throw a seed that bursts where you aim and leaves fire on the ground.",
+			"A line of fire on the ground that drifts with the wind.",
+			"Spin for 5 s and throw fire all round. Your burns are twice as hot."
+		],
+		"person": "Had one small fire to look after",
+		"memory": "In Emberwood we were each given one fire to look after. It was a small job, and I was a small girl. I only had to not leave.",
+		"evo": [
+			[
+				"Seed Cluster",
+				"Ember Seed splits into three bursts when it lands"
+			],
+			[
+				"Firestorm Lane",
+				"Flame Lane is 10 long with fires twice the size"
+			],
+			[
+				"Inferno Waltz",
+				"Wildfire Waltz throws fire four ways and lasts 7 s"
+			]
+		],
+		"answers": [
+			"I do not leave any more. I am staying until this is done.",
+			"Please move. I do not want to burn anything else."
+		]
+	},
+	{
+		"id": "skyshot",
+		"name": "Skyshot",
+		"role": "Archer",
+		"summary": "Arrows the wind bends hit harder. Leap away, rain arrows.",
+		"cost": 80,
+		"color": "#B2E6FF",
+		"how": "Arrows that the wind has bent hit up to 60% harder.",
+		"tip": "Shoot across the wind, not along it, and lead your aim a little against it.",
+		"wait": [
+			4.5,
+			7
+		],
+		"skills": [
+			"Split Arrow",
+			"Updraft",
+			"Rain of Feathers"
+		],
+		"moves": [
+			"A fast arrow. The wind bends it strongly.",
+			"Five arrows at once, spread like a fan.",
+			"Leap back. A gust lifts whoever stood near you, and your next shot is critical.",
+			"Arrows rain on the spot you aim at for 3 s."
+		],
+		"person": "Shot messages to his brother. Hates a straight arrow",
+		"memory": "My brother and I shot messages across the gap between the islands. A strip of cloth round the shaft. Mostly they said things like YOUR TURN TO COOK.",
+		"evo": [
+			[
+				"Storm of Arrows",
+				"Split Arrow fires nine arrows that pierce three enemies"
+			],
+			[
+				"Skyward",
+				"Updraft's gust is wider and your next three shots crit"
+			],
+			[
+				"Feather Tempest",
+				"Rain of Feathers covers a wider area for 5 s"
+			]
+		],
+		"answers": [
+			"I will aim to the side. I always do.",
+			"Do not wave at me. Please. Just do not wave."
+		]
+	},
+	{
+		"id": "sporecaller",
+		"name": "Sporecaller",
+		"role": "Poison",
+		"summary": "Kills grow mushrooms. Walking minions and drifting pollen.",
+		"cost": 100,
+		"color": "#D9A6FF",
+		"how": "Enemies that die near you leave a mushroom. It bursts in poison when another one comes close.",
+		"tip": "Lead them back over the ground where the last ones fell.",
+		"wait": [
+			10,
+			8
+		],
+		"skills": [
+			"Bloom Minions",
+			"Pollen Cloud",
+			"Grand Bloom"
+		],
+		"moves": [
+			"A short puff of spores in front of you. It poisons.",
+			"Two walking mushrooms chase and bite for 12 s.",
+			"A cloud that drifts with the wind. It slows and poisons whoever is in it.",
+			"A giant flower stands for 6 s. It heals you and hurts everyone round it."
+		],
+		"person": "Went down for one afternoon",
+		"memory": "I went down to pick mushrooms, and I was away for one afternoon. When I came up again, my house belonged to people who had bought it from my grandchildren.",
+		"evo": [
+			[
+				"Bloom Swarm",
+				"Bloom Minions calls four minions that last 18 s"
+			],
+			[
+				"Pollen Storm",
+				"Pollen Cloud is twice as wide and lasts 10 s"
+			],
+			[
+				"World Bloom",
+				"Grand Bloom reaches twice as far and heals twice as much"
+			]
+		],
+		"answers": [
+			"I have all afternoon. I think.",
+			"The little ones like you. They like everybody. It is a problem."
+		]
+	},
+	{
+		"id": "hollowbard",
+		"name": "Hollow Bard",
+		"role": "Control",
+		"summary": "Attack on the beat. Sleep enemies, send their shots back.",
+		"cost": 120,
+		"color": "#F2CC73",
+		"how": "A ring pulses under you like a drum. Strike on the beat for 40% more damage and extra Gale.",
+		"tip": "Do not hurry. One strike on the beat is worth more than two beside it.",
+		"wait": [
+			4,
+			9
+		],
+		"skills": [
+			"Echo Note",
+			"Lull",
+			"Requiem Wind"
+		],
+		"moves": [
+			"A short wave of sound that goes through two enemies.",
+			"A note that jumps from one enemy to the next, up to five times.",
+			"Sing the enemies near you to sleep. Their shots go quiet.",
+			"Every enemy shot stops in the air, enemies freeze, and then the shots fly back at them."
+		],
+		"person": "Sold his voice. Plays the space around it",
+		"memory": "I sold my voice to a woman on the coast for a tune that nobody could forget. It seemed like a good trade. I was twenty, and I had a great deal of voice.",
+		"evo": [
+			[
+				"Resonance",
+				"Echo Note bounces ten times, hitting harder each time"
+			],
+			[
+				"Deep Lull",
+				"Lull reaches twice as far and sleep lasts 4 s"
+			],
+			[
+				"Grand Requiem",
+				"Requiem Wind reaches much further and returned shots hit for 25"
+			]
+		],
+		"answers": [
+			"( He shakes his head, and counts you in. )",
+			"( He plays three notes, and leaves out the fourth. )"
+		]
+	},
+	{
+		"id": "gravetender",
+		"name": "Gravetender",
+		"role": "Necromancer",
+		"summary": "Catch the souls of the fallen and spend them on skeletons.",
+		"cost": 120,
+		"color": "#73F2B2",
+		"how": "The fallen leave souls that drift on the wind. Catch up to five: each adds 6% to your attack.",
+		"tip": "Hold your souls while you strike. Spend them when you need friends.",
+		"wait": [
+			9,
+			9
+		],
+		"skills": [
+			"Raise Bones",
+			"Grave Grasp",
+			"Night of the Dead"
+		],
+		"moves": [
+			"A wide sweep of the scythe that drags enemies in.",
+			"A skeleton gets up to fight for you, and one more for every soul you spend.",
+			"Hands come out of the ground where you aim. They hold enemies and drink their health for you.",
+			"For 8 s, whatever dies gets up again on your side."
+		],
+		"person": "Has the same trade as Hoarbreath, from the other end",
+		"memory": "Ours was the village where the road ended. If you died further on, somebody brought you to us. I dug, and my husband carved. He was slow. I used to tease him that the dead would wait.",
+		"evo": [
+			[
+				"Bone Legion",
+				"Raise Bones calls two more skeletons, and they last 20 s"
+			],
+			[
+				"Hungry Earth",
+				"Grave Grasp is much wider and heals you twice as much"
+			],
+			[
+				"Endless Night",
+				"Night of the Dead lasts 12 s and your skeletons hit twice as hard"
+			]
+		],
+		"answers": [
+			"I will say your name in the morning. I promise.",
+			"Somebody has to do the digging. It may as well be done kindly."
+		]
+	},
+	{
+		"id": "mistfoot",
+		"name": "Mistfoot",
+		"role": "Ninja",
+		"summary": "Throwing stars pin paper seals. The third seal explodes.",
+		"cost": 100,
+		"color": "#8C9EF2",
+		"how": "Every star that lands pins a paper seal on the enemy. The third seal makes them all explode.",
+		"tip": "Stay on one enemy until the third seal, then move to the next.",
+		"wait": [
+			11,
+			7
+		],
+		"skills": [
+			"Shadow Doubles",
+			"Smoke Step",
+			"Hundred Stars"
+		],
+		"moves": [
+			"Throwing stars: one, one, then three.",
+			"Two dark copies of you appear and throw whenever you do.",
+			"Drop a smoke bomb that blinds and seals, and be five steps away.",
+			"Rings of stars for 3 s. Then every seal in the room bursts at once."
+		],
+		"person": "You nearly forgot this one",
+		"memory": "They teach you to walk on paper without tearing it. Then on wet paper. Then on snow. Then they teach you to walk out of a room so that nobody remembers you were in it.",
+		"evo": [
+			[
+				"Four Shadows",
+				"Shadow Doubles calls four copies of you"
+			],
+			[
+				"Choking Smoke",
+				"A second bomb goes off where you arrive, and smoke holds enemies for 2 s"
+			],
+			[
+				"Thousand Stars",
+				"Hundred Stars lasts 5 s with twelve stars in every ring"
+			]
+		],
+		"answers": [
+			"You will not remember this. I will.",
+			"I am over here. No. Here."
+		]
+	},
+	{
+		"id": "wildcaller",
+		"name": "Wildcaller",
+		"role": "Summoner",
+		"summary": "A wolf, a bear and a hawk hunt whatever you hit.",
+		"cost": 120,
+		"color": "#FFA885",
+		"how": "Your beasts hunt whatever you hit last, and hit it 30% harder.",
+		"tip": "One bird is enough to point the pack. Tag the dangerous one, then keep your distance.",
+		"wait": [
+			7,
+			8
+		],
+		"skills": [
+			"Call the Pack",
+			"Stampede",
+			"The White Stag"
+		],
+		"moves": [
+			"A spirit bird that leans towards enemies by itself.",
+			"Calls a wolf, then a bear, then a hawk. Each stays 22 s, three at a time.",
+			"The pack charges where you point, with a herd of spirits in front of it.",
+			"A great white stag stays 12 s. Each stamp heals you, and the pack hits harder."
+		],
+		"person": "Never asked the wolf whether she wanted to",
+		"memory": "I was lost in the snow when I was four. They found me in nine days, fat and cross, and smelling of wolf. I have been sorry about being found ever since, though I would not say so to my aunt.",
+		"evo": [
+			[
+				"Full Moon",
+				"Call the Pack brings two beasts at once, and five can stay"
+			],
+			[
+				"Endless Herd",
+				"Stampede sends twice as many spirits over a wider path"
+			],
+			[
+				"Forest King",
+				"The White Stag stays 18 s and its stamps stun enemies"
+			]
+		],
+		"answers": [
+			"She does not like the way that you are looking at me.",
+			"We only came through. But we do not go round."
+		]
+	},
+	{
+		"id": "nightthorn",
+		"name": "Nightthorn",
+		"role": "Assassin",
+		"summary": "Strike from behind to crit. Vanish, lunge, and mark them all.",
+		"cost": 120,
+		"color": "#F280D9",
+		"how": "A strike from behind is always critical.",
+		"tip": "Let them look at something else: walk round them, or step out of the dark with your first skill.",
+		"wait": [
+			5,
+			11
+		],
+		"skills": [
+			"Shadow Lunge",
+			"Nightveil",
+			"Death Mark"
+		],
+		"moves": [
+			"Two quick stabs, close and narrow.",
+			"Appear behind an enemy and stab it. If it dies, you can do it again at once.",
+			"Gone for 3 s: nothing can touch you, and the strike that ends it hits three times as hard.",
+			"Marks everything near you, visits each of them, and then every mark opens."
+		],
+		"person": "Was once asked to be gentle",
+		"memory": "I have killed eleven people for money and one for nothing. I think about the eleven quite often. I think about the one with every step I take.",
+		"evo": [
+			[
+				"Chain of Thorns",
+				"Shadow Lunge strikes up to three enemies in a row"
+			],
+			[
+				"Endless Dusk",
+				"Nightveil lasts 5 s and cuts everything near you when it ends"
+			],
+			[
+				"A Thousand Thorns",
+				"Death Mark strikes twelve times and the marks hit much harder"
+			]
+		],
+		"answers": [
+			"I will be gentle. I am always asked to be gentle.",
+			"Turn round, if you would rather not see it."
+		]
+	},
+	{
+		"id": "bloodbark",
+		"name": "Bloodbark",
+		"role": "Berserker",
+		"summary": "The less health you have, the harder and faster you hit.",
+		"cost": 100,
+		"color": "#FF615C",
+		"how": "The less health you have, the harder you hit, up to 70%, and the faster, up to 40%.",
+		"tip": "Half health is not a reason to run. Keep Blood Howl for the moment when it is nearly over.",
+		"wait": [
+			6,
+			13
+		],
+		"skills": [
+			"Skullsplitter",
+			"Blood Howl",
+			"Red Storm"
+		],
+		"moves": [
+			"Left axe, right axe, then a full turn.",
+			"Leap, and break the ground where you land.",
+			"Pay 12% of your health to throw everyone back. For 6 s every hit heals you.",
+			"Spin your axes for 5 s while you walk. Nothing can finish you until it ends."
+		],
+		"person": "Would like to be tired in the ordinary way",
+		"memory": "They kept us in the dark under the arena, and they let us out when the crowd wanted something. I was good at it. It is a bad thing to be good at.",
+		"evo": [
+			[
+				"Earthbreaker",
+				"Skullsplitter sends three more shocks ahead of you"
+			],
+			[
+				"Red Harvest",
+				"Blood Howl lasts 9 s and every hit heals twice as much"
+			],
+			[
+				"Crimson Cyclone",
+				"Red Storm is wider, lasts 7 s and pulls enemies in"
+			]
+		],
+		"answers": [
+			"I am good at this. I am sorry.",
+			"Keep your left up. Somebody used to tell me that."
+		]
+	},
+	{
+		"id": "hexbinder",
+		"name": "Hexbinder",
+		"role": "Warlock",
+		"summary": "Curse a crowd, then hurt one and they all feel it.",
+		"cost": 140,
+		"color": "#ADED4C",
+		"how": "What you hit is cursed for 7 s. Cursed enemies share their pain: each feels 15% of what the others take.",
+		"tip": "Touch everybody once. Then put all you have into one of them.",
+		"wait": [
+			8,
+			8
+		],
+		"skills": [
+			"Soul Chains",
+			"Hungry Maw",
+			"The Watcher"
+		],
+		"moves": [
+			"A watching eye that flies where you point.",
+			"Chains to the three nearest enemies. They drain them for 3 s and feed you.",
+			"A mouth opens under them, pulls them in and bites.",
+			"A great eye hangs over you for 7 s and burns whatever you look at."
+		],
+		"person": "Looks at a chimney, from a long way off",
+		"memory": "I kept the ledger for the Watcher. It is only a big eye, and somebody has to do the writing. So many souls, so many debts. I had very neat handwriting.",
+		"evo": [
+			[
+				"Chain Gang",
+				"Soul Chains hold six enemies and last 4 s"
+			],
+			[
+				"Endless Hunger",
+				"Hungry Maw bites three times"
+			],
+			[
+				"Ten Thousand Lashes",
+				"The Watcher stays 10 s and its gaze is almost twice as wide"
+			]
+		],
+		"answers": [
+			"There is a page with your name on it. I did not write it.",
+			"Let us be professional about this."
+		]
+	},
+	{
+		"id": "mirrormoth",
+		"name": "Mirrormoth",
+		"role": "Illusionist",
+		"summary": "Decoys draw enemies away. Swap places and turn copies on them.",
+		"cost": 140,
+		"color": "#99EBFF",
+		"how": "Every dash leaves a reflection behind. Enemies attack it, and it cuts them when it breaks.",
+		"tip": "Dash past them, not away. The reflection should stand in the middle of them.",
+		"wait": [
+			8,
+			6
+		],
+		"skills": [
+			"Mirror Image",
+			"Trade Places",
+			"Masquerade"
+		],
+		"moves": [
+			"A shard that splits towards two more enemies when it lands.",
+			"A sturdy double stands in your place for 6 s while you slip away.",
+			"Swap places with your reflection, or with the enemy you point at. Both spots burst into glass and daze.",
+			"Every enemy near you meets a false copy of itself, which fights it for 10 s."
+		],
+		"person": "Always asks for two tickets",
+		"memory": "There were two of us, and people could not tell which was which, and after a time we could not either. We thought that it was funny. We used to trade names at breakfast.",
+		"evo": [
+			[
+				"Hall of Mirrors",
+				"Mirror Image makes three reflections"
+			],
+			[
+				"Change Partners",
+				"Trade Places reaches further, hits harder and dazes for 2.2 s"
+			],
+			[
+				"Grand Ball",
+				"Masquerade makes two copies of each enemy and lasts 15 s"
+			]
+		],
+		"answers": [
+			"We are sorry about this. I am. I am sorry about this.",
+			"Do not worry. It is only me."
+		]
+	},
+	{
+		"id": "blackbriar",
+		"name": "Blackbriar",
+		"role": "Dark Knight",
+		"summary": "Slow, heavy, hard to kill. Stores pain and strikes it back.",
+		"cost": 140,
+		"color": "#7399FF",
+		"how": "Your plate takes 15% off every hit and remembers the rest. Each third strike lets it out as a wave.",
+		"tip": "Being hit is part of it. Guard the worst blow and pay it back on the third strike.",
+		"wait": [
+			7,
+			9
+		],
+		"skills": [
+			"Black Charge",
+			"Briar Guard",
+			"Black Sun"
+		],
+		"moves": [
+			"A greatsword, slow and wide.",
+			"Run them down, carry them along, and slam at the end.",
+			"For 1.8 s nothing gets through. Whoever strikes you is cut, and then the thorns burst.",
+			"The sun goes out for 8 s. Enemies near you wither, you mend, and every strike sends a wave."
+		],
+		"person": "Has not been told that he can stop",
+		"memory": "I swore to stand at a door. It was a good door. The king was behind it, and I was told that nothing was to pass. Nobody told me that I could stop.",
+		"evo": [
+			[
+				"Juggernaut",
+				"Black Charge runs much further and slams a wider area"
+			],
+			[
+				"Crown of Thorns",
+				"Briar Guard lasts 3 s and cuts attackers twice as deep"
+			],
+			[
+				"Total Eclipse",
+				"Black Sun lasts 12 s and reaches further"
+			]
+		],
+		"answers": [
+			"Nobody has told me that I can stop.",
+			"I was told to stand at a door. You are in front of it."
+		]
+	},
+	{
+		"id": "windwright",
+		"name": "Windwright",
+		"role": "Builder",
+		"summary": "Builds windmills that fight for her. They love the wind behind them.",
+		"cost": 140,
+		"color": "#FFCC6B",
+		"how": "Your mills turn up to twice as fast against whatever stands downwind of them.",
+		"tip": "Build with the wind at your back, then draw enemies in front of the mills.",
+		"wait": [
+			6,
+			9
+		],
+		"skills": [
+			"Little Mill",
+			"Full Turn",
+			"The Great Mill"
+		],
+		"moves": [
+			"A thrown cog that skips on to a second enemy. Every third one is big and skips twice.",
+			"A windmill that throws blades of wind by itself. Two can stand at once.",
+			"You and every mill let off a ring of wind. Then the mills run wild for a while.",
+			"A tower whose two arms of wind sweep round and round."
+		],
+		"person": "Still has the measurements in her pocket",
+		"memory": "I built nine of the old mills. He ran them. People said the miller this and the miller that. Nobody ever asks who made the wheel go round.",
+		"evo": [
+			[
+				"Mill Row",
+				"Three Little Mills can stand at once, and they last 24 s"
+			],
+			[
+				"Runaway Gears",
+				"Full Turn lifts enemies off their feet and the mills run wild for 8 s"
+			],
+			[
+				"Harvest Wind",
+				"The Great Mill stands for 13 s and draws enemies in"
+			]
+		],
+		"answers": [
+			"Hold still. I need the measurements.",
+			"I am not here to break anything. I am here to find out what is wrong."
+		]
+	},
+	{
+		"id": "foxglove",
+		"name": "Foxglove",
+		"role": "Trickster",
+		"summary": "Cards that pay out in pairs and threes. Swaps places and rolls a die.",
+		"cost": 140,
+		"color": "#FA78A8",
+		"how": "Your next card floats beside you. Two of a suit in a row hit half as hard again, and the third brings two more.",
+		"tip": "Dashing swaps the next card. Dash when it breaks your pair, and throw when it makes one.",
+		"wait": [
+			7,
+			8
+		],
+		"skills": [
+			"Switcheroo",
+			"Loaded Dice",
+			"The Big Trick"
+		],
+		"moves": [
+			"A flicked card. Leaf goes through one enemy, Ember burns, Frost chills, Storm jumps on.",
+			"Throw your hat and be under it, or trade places with the enemy it hits. A jack-in-the-box waits where you stood.",
+			"One die, six results, and all of them are good. Never the same one twice in a row.",
+			"Everything holds still under an enormous hat, with a card on each enemy. Then he snaps his fingers."
+		],
+		"person": "Cheats, but only the other side",
+		"memory": "I did weddings, name days and one funeral, by mistake. They had already paid. I took a dove out of the hat at the end, and nobody clapped, and the widow asked whether she might keep the dove.",
+		"evo": [
+			[
+				"Jack and Jill",
+				"Switcheroo leaves a second box where you land, and both burst wider and harder"
+			],
+			[
+				"A Pair of Dice",
+				"Loaded Dice rolls two dice, and both of them count"
+			],
+			[
+				"Encore",
+				"Whatever is still standing after The Big Trick gets a second card"
+			]
+		],
+		"answers": [
+			"Is this your card? It is going to be.",
+			"I would clap, but I have something up both sleeves."
+		]
+	}
+]

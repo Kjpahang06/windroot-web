@@ -1,0 +1,692 @@
+[
+	{
+		"id": "canopy",
+		"name": "Whispering Canopy",
+		"tagline": "Giant trees that can be felled onto enemies",
+		"stage": 0,
+		"secret": false,
+		"colors": [
+			"#214A38",
+			"#3B6E38",
+			"#6E9945",
+			"#A8C2B2",
+			"#FFDEA8"
+		],
+		"text": "The near edge of the World Tree's shade. The trees whisper here with their own leaves rubbing together, because there is no wind to do it for them. Some have died standing. Three good blows and they come down.",
+		"elder": "bellows",
+		"elderName": "Old Bellows",
+		"creatures": [
+			{
+				"slug": "thornling",
+				"name": "Thornling",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "A turnip with a grievance. It was going to be soup, and it has never forgiven anyone. It runs at you and swings. Step back, then step in.",
+				"hp": 30,
+				"element": "None"
+			},
+			{
+				"slug": "spore-spitter",
+				"name": "Spore Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "It has one trick, and it has been waiting for years for somebody to show it to. Its shots bend with the wind.",
+				"hp": 22,
+				"element": "None"
+			},
+			{
+				"slug": "bramble-boar",
+				"name": "Bramble Boar",
+				"w": 24,
+				"h": 46,
+				"elite": false,
+				"text": "It charges in a straight line, and it has never once asked itself what is at the end. A rock, a tree or a wall will do nicely.",
+				"hp": 48,
+				"element": "None"
+			},
+			{
+				"slug": "leaf-wisp",
+				"name": "Leaf Wisp",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "A handful of leaves that was in the air when the wind stopped, and refused to come down. It throws them in rings, eight at a time.",
+				"hp": 16,
+				"element": "None"
+			},
+			{
+				"slug": "briar-matron",
+				"name": "Briar Matron",
+				"w": 68,
+				"h": 96,
+				"elite": true,
+				"text": "She has buried a great many children, and most of them have come up again. Every third breath, she calls two more.",
+				"hp": 220,
+				"element": "None"
+			}
+		]
+	},
+	{
+		"id": "skyreach",
+		"name": "Skyreach Isles",
+		"tagline": "Gusts push everyone toward the edge",
+		"stage": 1,
+		"secret": false,
+		"colors": [
+			"#457366",
+			"#73A375",
+			"#B8D694",
+			"#B8D1F2",
+			"#FFF7E6"
+		],
+		"text": "Pieces of a mountain that never came down. The gusts are the last strong wind in the world, and they have been practising. Watch your feet. The edge does not have a wall, because nobody thought that they would need one.",
+		"elder": "cirrus",
+		"elderName": "Cirrus Colossus",
+		"creatures": [
+			{
+				"slug": "gust-sprite",
+				"name": "Gust Sprite",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "What a leaf wisp turns into if it is allowed to go up as far as it wants.",
+				"hp": 17.6,
+				"element": "Wind"
+			},
+			{
+				"slug": "cliff-hawk",
+				"name": "Cliff Hawk",
+				"w": 62,
+				"h": 24,
+				"elite": false,
+				"text": "It dives where you were standing. It has never in its life had to do it twice.",
+				"hp": 26,
+				"element": "Wind"
+			},
+			{
+				"slug": "stone-ram",
+				"name": "Stone Ram",
+				"w": 24,
+				"h": 46,
+				"elite": false,
+				"text": "It was a statue of a ram. It charges like somebody who has had a long time to think about it.",
+				"hp": 60,
+				"element": "None"
+			},
+			{
+				"slug": "cloud-spitter",
+				"name": "Cloud Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "It drank from a cloud. Now it is always about to sneeze.",
+				"hp": 25.3,
+				"element": "Wind"
+			},
+			{
+				"slug": "storm-roc",
+				"name": "Storm Roc",
+				"w": 62,
+				"h": 24,
+				"elite": true,
+				"text": "The hawks are its fleas.",
+				"hp": 65,
+				"element": "Wind"
+			}
+		]
+	},
+	{
+		"id": "emberwood",
+		"name": "Emberwood",
+		"tagline": "Fire spreads downwind",
+		"stage": 2,
+		"secret": false,
+		"colors": [
+			"#5C1C17",
+			"#A83D1A",
+			"#E0802E",
+			"#8C614C",
+			"#FFB273"
+		],
+		"text": "A forest that has been on fire for longer than it was ever a forest. The flames go wherever the wind does. The people who lived here each kept one small fire. You can still find the stones, in rings, about a child's step across.",
+		"elder": "scorch",
+		"elderName": "Scorchbellow",
+		"creatures": [
+			{
+				"slug": "ash-imp",
+				"name": "Ash Imp",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "You can still see what was written on it, if it holds still. It was a letter.",
+				"hp": 39,
+				"element": "Fire"
+			},
+			{
+				"slug": "cinder-spitter",
+				"name": "Cinder Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "It was the kettle, in somebody's house.",
+				"hp": 28.6,
+				"element": "Fire"
+			},
+			{
+				"slug": "coal-boar",
+				"name": "Coal Boar",
+				"w": 24,
+				"h": 46,
+				"elite": false,
+				"text": "It is only warm on the inside. It is trying to share.",
+				"hp": 67.2,
+				"element": "Fire"
+			},
+			{
+				"slug": "ember-wisp",
+				"name": "Ember Wisp",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "The leaves were still falling when they caught.",
+				"hp": 20.8,
+				"element": "Fire"
+			},
+			{
+				"slug": "kiln-matron",
+				"name": "Kiln Matron",
+				"w": 68,
+				"h": 96,
+				"elite": true,
+				"text": "She keeps her children very warm.",
+				"hp": 330,
+				"element": "Fire"
+			}
+		]
+	},
+	{
+		"id": "frostpine",
+		"name": "Frostpine Hollow",
+		"tagline": "Sliding ice under an aurora",
+		"stage": 3,
+		"secret": false,
+		"colors": [
+			"#1F454C",
+			"#386B6B",
+			"#D6E6FA",
+			"#B2C7E0",
+			"#D9E6FF"
+		],
+		"text": "Snow that has never been walked on, over people who sat down for a moment. The ice is very clear. Do not look down through it. The green lights in the sky are said to be the last breath that anybody took here.",
+		"elder": "hoar",
+		"elderName": "Hoarbreath",
+		"creatures": [
+			{
+				"slug": "rime-thornling",
+				"name": "Rime Thornling",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "Somebody made it a scarf. It is all that is holding it together.",
+				"hp": 48,
+				"element": "Frost"
+			},
+			{
+				"slug": "icicle-spitter",
+				"name": "Icicle Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "Its shots chill you. Three of them, and you will want to sit down. Do not sit down.",
+				"hp": 35.2,
+				"element": "Frost"
+			},
+			{
+				"slug": "glacier-boar",
+				"name": "Glacier Boar",
+				"w": 24,
+				"h": 46,
+				"elite": false,
+				"text": "On ice it cannot stop. Neither can you. This is not a comfort to either of you.",
+				"hp": 81.60001,
+				"element": "Frost"
+			},
+			{
+				"slug": "snow-wisp",
+				"name": "Snow Wisp",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "No two are alike. They are extremely proud of it.",
+				"hp": 25.6,
+				"element": "Frost"
+			},
+			{
+				"slug": "rime-matron",
+				"name": "Rime Matron",
+				"w": 68,
+				"h": 96,
+				"elite": true,
+				"text": "She tucks them in. She has very cold hands.",
+				"hp": 396,
+				"element": "Frost"
+			}
+		]
+	},
+	{
+		"id": "mangrove",
+		"name": "Sunken Mangrove",
+		"tagline": "A secret: glowing water and drifting spores",
+		"stage": 3,
+		"secret": true,
+		"colors": [
+			"#143D40",
+			"#246657",
+			"#5CA875",
+			"#406161",
+			"#B2F2E6"
+		],
+		"text": "Where all the water in the world goes to be quiet. You are not supposed to be here. The roots moved aside for you, and it would be polite to wonder why.",
+		"elder": "drowned",
+		"elderName": "The Drowned Bloom",
+		"creatures": [
+			{
+				"slug": "bog-thornling",
+				"name": "Bog Thornling",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "It is mostly bog.",
+				"hp": 51,
+				"element": "Poison"
+			},
+			{
+				"slug": "glowcap-spitter",
+				"name": "Glowcap Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "It glows so that you can see what is about to happen to you. It thinks that this is manners.",
+				"hp": 37.4,
+				"element": "Poison"
+			},
+			{
+				"slug": "mire-boar",
+				"name": "Mire Boar",
+				"w": 24,
+				"h": 46,
+				"elite": false,
+				"text": "There is a saddle on it. It is much too small for you.",
+				"hp": 86.39999,
+				"element": "Poison"
+			},
+			{
+				"slug": "glow-wisp",
+				"name": "Glow Wisp",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "Each one is a word that somebody decided not to say.",
+				"hp": 27.2,
+				"element": "Poison"
+			},
+			{
+				"slug": "mangrove-matron",
+				"name": "Mangrove Matron",
+				"w": 68,
+				"h": 96,
+				"elite": true,
+				"text": "She was the midwife to the youngest elder, and she has not told anyone, and she will not tell you.",
+				"hp": 418,
+				"element": "Poison"
+			}
+		]
+	},
+	{
+		"id": "coast",
+		"name": "Stormglass Coast",
+		"tagline": "The tide comes in with the wind, and lightning loves the water",
+		"stage": 0,
+		"secret": false,
+		"colors": [
+			"#294F4F",
+			"#4A735E",
+			"#8AA373",
+			"#99ABBD",
+			"#F0EBE0"
+		],
+		"text": "A beach of storm glass, where lightning struck the sand so often that it set. The tide comes in from whichever side the wind does. When it does, get out of the water: the sky here remembers every ship.",
+		"elder": "tidemother",
+		"elderName": "Maelis, the Tidemother",
+		"creatures": [
+			{
+				"slug": "salt-thornling",
+				"name": "Salt Thornling",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "It rolled down to the beach to see the sea. It has been very disappointed.",
+				"hp": 30,
+				"element": "None"
+			},
+			{
+				"slug": "wreck-gull",
+				"name": "Wreck Gull",
+				"w": 64,
+				"h": 26,
+				"elite": false,
+				"text": "It takes your crowns and flies. Nobody knows what it wants them for. There is a nest on the wreck, and it shines so brightly that ships used to steer by it. Bring it down before it goes over the edge, and you get them back.",
+				"hp": 20,
+				"element": "None"
+			},
+			{
+				"slug": "shellback",
+				"name": "Shellback",
+				"w": 46,
+				"h": 32,
+				"elite": false,
+				"text": "It lives behind a door that it carries with it. Nothing gets through the front. It has to put the door down to hit you, and it turns round very slowly.",
+				"hp": 38,
+				"element": "None"
+			},
+			{
+				"slug": "storm-jelly",
+				"name": "Storm Jelly",
+				"w": 28,
+				"h": 42,
+				"elite": false,
+				"text": "It drifted up out of the sea during the last storm, and it kept some of it. Its spark does not care who is standing there. Bring it its friends.",
+				"hp": 22,
+				"element": "None"
+			},
+			{
+				"slug": "drowned-captain",
+				"name": "Drowned Captain",
+				"w": 54,
+				"h": 65,
+				"elite": true,
+				"text": "He went down with the ship, and then he came up without it. The anchor is all that is left of his command. He throws it, and he pulls. The gulls still answer him, out of pity.",
+				"hp": 230,
+				"element": "None"
+			}
+		]
+	},
+	{
+		"id": "dunes",
+		"name": "Sunscar Dunes",
+		"tagline": "Sandstorms hide everything until the wind turns",
+		"stage": 1,
+		"secret": false,
+		"colors": [
+			"#596133",
+			"#858742",
+			"#C2B25C",
+			"#E8C494",
+			"#FFE6B2"
+		],
+		"text": "Nine hundred orchards, under forty feet of sand. A storm walks up and down here looking for them. It cannot see you further than a few steps, and you cannot see it either. It gives up when the wind turns.",
+		"elder": "serpent",
+		"elderName": "Sirocco, the Buried Serpent",
+		"creatures": [
+			{
+				"slug": "dust-thornling",
+				"name": "Dust Thornling",
+				"w": 30,
+				"h": 37,
+				"elite": false,
+				"text": "A dried one. It rattles.",
+				"hp": 34.5,
+				"element": "None"
+			},
+			{
+				"slug": "glass-scorpion",
+				"name": "Glass Scorpion",
+				"w": 46,
+				"h": 54,
+				"elite": false,
+				"text": "It walked over the sand where the lightning had been and came out the other side clear. What it spits breaks where it lands. Do not walk there.",
+				"hp": 32.2,
+				"element": "None"
+			},
+			{
+				"slug": "sand-skimmer",
+				"name": "Sand Skimmer",
+				"w": 56,
+				"h": 31,
+				"elite": false,
+				"text": "Watch the sand, not the skimmer. When the dust runs towards you, count one, and move. It needs a while to get its breath back afterwards.",
+				"hp": 39.1,
+				"element": "None"
+			},
+			{
+				"slug": "dust-dervish",
+				"name": "Dust Dervish",
+				"w": 40,
+				"h": 41,
+				"elite": false,
+				"text": "He began to dance on the evening that the wind stopped, to bring it back. He is still sure that it was about to work.",
+				"hp": 29.9,
+				"element": "None"
+			},
+			{
+				"slug": "tomb-jackal",
+				"name": "Tomb Jackal",
+				"w": 41,
+				"h": 71,
+				"elite": true,
+				"text": "It was set to guard a tomb from thieves. The tomb is under the sand now, and it has decided that everybody is a thief. It leaps three times. Do not relax after two.",
+				"hp": 252,
+				"element": "None"
+			}
+		]
+	},
+	{
+		"id": "caverns",
+		"name": "Gloamcap Caverns",
+		"tagline": "No sky, no sun. Strike the mushrooms and they glow",
+		"stage": 2,
+		"secret": false,
+		"colors": [
+			"#295C70",
+			"#479999",
+			"#8FE0C7",
+			"#1A1A2B",
+			"#8CA6FF"
+		],
+		"text": "The dark under the oldest root. The pale mushrooms remember light, and will give some back if you knock. The rest of what lives here has got used to doing without, and would like you to get used to it as well.",
+		"elder": "choir",
+		"elderName": "Murmur, the Blind Choir",
+		"creatures": [
+			{
+				"slug": "cap-shambler",
+				"name": "Cap Shambler",
+				"w": 34,
+				"h": 43,
+				"elite": false,
+				"text": "One mushroom among others, until you walk past it. If you count them on the way in, count them again on the way out.",
+				"hp": 40.5,
+				"element": "None"
+			},
+			{
+				"slug": "lantern-bat",
+				"name": "Lantern Bat",
+				"w": 60,
+				"h": 42,
+				"elite": false,
+				"text": "It is in love with every light that it sees, and it puts them all out. It carries a lamp from the last miner who trusted it.",
+				"hp": 24.3,
+				"element": "None"
+			},
+			{
+				"slug": "crystal-golem",
+				"name": "Crystal Golem",
+				"w": 52,
+				"h": 60,
+				"elite": false,
+				"text": "Break it and there are two. Break those and there is only gravel, and a sound like a very small bell.",
+				"hp": 62.1,
+				"element": "None"
+			},
+			{
+				"slug": "pale-spitter",
+				"name": "Pale Spitter",
+				"w": 31,
+				"h": 40,
+				"elite": false,
+				"text": "It has never seen the sun, and it has heard bad things.",
+				"hp": 27.5,
+				"element": "Poison"
+			},
+			{
+				"slug": "lampless-miner",
+				"name": "Lampless Miner",
+				"w": 46,
+				"h": 53,
+				"elite": true,
+				"text": "He dug towards a light. It was somebody else's lamp, on the other side, digging towards his. He puts them all out now. He does not want it to happen to anybody else.",
+				"hp": 333.5,
+				"element": "None"
+			}
+		]
+	},
+	{
+		"id": "ruins",
+		"name": "The Windless Ruins",
+		"tagline": "The air is dead. Start the old mills and choose where it blows",
+		"stage": 3,
+		"secret": false,
+		"colors": [
+			"#66572B",
+			"#9E823D",
+			"#D6B866",
+			"#C4BDA3",
+			"#FFEBC7"
+		],
+		"text": "A town that was built to be blown on. Every roof has a sail, and every sail is still. You can start the old mills by hand, for a while. When one of them turns, shutters open in houses that have nobody in them.",
+		"elder": "miller",
+		"elderName": "The Miller King",
+		"creatures": [
+			{
+				"slug": "straw-man",
+				"name": "Straw Man",
+				"w": 56,
+				"h": 58,
+				"elite": false,
+				"text": "It does not move while you look at it. It is only shy. It has a great deal to tell you, and it would like to do it from right behind you.",
+				"hp": 48,
+				"element": "None"
+			},
+			{
+				"slug": "mill-drone",
+				"name": "Mill Drone",
+				"w": 52,
+				"h": 39,
+				"elite": false,
+				"text": "It still thinks that it is bringing in the harvest. The blade goes out, and it comes back. You are standing in the wheat.",
+				"hp": 35.2,
+				"element": "None"
+			},
+			{
+				"slug": "bell-sentinel",
+				"name": "Bell Sentinel",
+				"w": 46,
+				"h": 49,
+				"elite": false,
+				"text": "It rings, and all the others remember what they were for. Deal with the bell first. Everybody used to know that.",
+				"hp": 70.4,
+				"element": "None"
+			},
+			{
+				"slug": "husk-wisp",
+				"name": "Husk Wisp",
+				"w": 36,
+				"h": 32,
+				"elite": false,
+				"text": "What was left on the floor when they had taken the grain.",
+				"hp": 25.6,
+				"element": "None"
+			},
+			{
+				"slug": "gatekeeper",
+				"name": "Gatekeeper",
+				"w": 56,
+				"h": 73,
+				"elite": true,
+				"text": "It wears the town gate. It took it off its hinges on the last night, so that nobody else could leave. It charges with it shut. If it hits a wall, it needs a moment to feel foolish.",
+				"hp": 425,
+				"element": "None"
+			}
+		]
+	},
+	{
+		"id": "blossom",
+		"name": "Petalfall Gardens",
+		"tagline": "Sleep pollen drifts on the wind: blow it at them, not at you",
+		"stage": 1,
+		"secret": false,
+		"colors": [
+			"#7A3866",
+			"#D6789E",
+			"#FCC7D9",
+			"#9E85B2",
+			"#FFC29E"
+		],
+		"text": "Nine hundred orchards were in blossom when their gardener went under the sand. This is where the petals came down. The trees here are asleep, and what they breathe out will put you to sleep as well, or whatever is chasing you. Keep the wind behind you.",
+		"elder": "ophelle",
+		"elderName": "Ophelle, the Unwaking",
+		"creatures": [
+			{
+				"slug": "petal-kit",
+				"name": "Petal Kit",
+				"w": 32,
+				"h": 53,
+				"elite": false,
+				"text": "There is one of it. It is very proud of the other two. Look at the ground: they have never learned how to make a shadow.",
+				"hp": 32.2,
+				"element": "None"
+			},
+			{
+				"slug": "paper-crane",
+				"name": "Paper Crane",
+				"w": 64,
+				"h": 33,
+				"elite": false,
+				"text": "Somebody folded a wish into it, and the wind was to carry it up. It still goes wherever the wind goes, looking for somebody to deliver it to. The corners are sharp.",
+				"hp": 23,
+				"element": "None"
+			},
+			{
+				"slug": "drowse-koi",
+				"name": "Drowse Koi",
+				"w": 30,
+				"h": 43,
+				"elite": false,
+				"text": "The pond dried, and it did not notice. It blows bubbles, and inside each one is an afternoon. Let the wind have them.",
+				"hp": 34.5,
+				"element": "None"
+			},
+			{
+				"slug": "lantern-keeper",
+				"name": "Lantern Keeper",
+				"w": 52,
+				"h": 57,
+				"elite": false,
+				"text": "It was put there to light the guests home. They have not left, as far as it knows. Its flame burns the pollen, and you. A Gale puts it out, and then it is only a stone that is cross.",
+				"hp": 50.6,
+				"element": "Fire"
+			},
+			{
+				"slug": "the-old-gardener",
+				"name": "The Old Gardener",
+				"w": 42,
+				"h": 60,
+				"elite": true,
+				"text": "He cuts whatever has grown out of line, along the line. He plants the flowers that keep her asleep, one row every evening. If you ask him why, he puts a finger to his lips.",
+				"hp": 270,
+				"element": "None"
+			}
+		]
+	}
+]

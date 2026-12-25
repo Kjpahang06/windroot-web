@@ -1,0 +1,70 @@
+@font-face { font-family: 'Alegreya'; src: url('@fontsource/alegreya/files/alegreya-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Alegreya'; src: url('@fontsource/alegreya/files/alegreya-latin-400-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Alegreya'; src: url('@fontsource/alegreya/files/alegreya-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Alegreya SC'; src: url('@fontsource/alegreya-sc/files/alegreya-sc-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+	--night: #0d2326;
+	--pine: #17403c;
+	--moss: #3c6e38;
+	--parch: #eadfbe;
+	--parch-deep: #d8c799;
+	--bark: #3d261b;
+	--wax: #8d3427;
+	--gold: #f3bd55;
+	--gust: #86e6da;
+	--head: 'Alegreya SC', 'Alegreya', Georgia, serif;
+	--body: 'Alegreya', Georgia, serif;
+	--edge: clamp(1.1rem, 5vw, 5.5rem);
+	--s-1: 0.95rem;
+	--s0: 1.2rem;
+	--s1: 1.45rem;
+	--s2: clamp(1.7rem, 1.3rem + 1.6vw, 2.4rem);
+	--s3: clamp(2.3rem, 1.6rem + 3vw, 4rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--night); color: var(--parch); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 var(--s0) / 1.55 var(--body); overflow-x: hidden; text-rendering: optimizeLegibility; }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--s3); }
+h2 { font-size: var(--s3); }
+h3 { font-size: var(--s1); }
+p { margin: 0 0 1em; max-width: 62ch; text-wrap: pretty; }
+p:last-child { margin-bottom: 0; }
+a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 0.18em; }
+a:hover { text-decoration-color: currentColor; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.pixel, .pixel img, img.pixel, canvas { image-rendering: pixelated; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--gold); color: var(--bark); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 0; z-index: 50; background: var(--gold); color: var(--bark); padding: 0.6rem 1rem; }
+.skip:focus { left: 0.5rem; top: 0.5rem; }
+
+/* The plank: the one kind of button, cut like the ones in the game. */
+.plank {
+	display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.2rem; padding: 0.55rem 1.7rem 0.65rem;
+	font: 700 var(--s1) / 1 var(--head); color: #fff3cf; text-decoration: none; border: 0;
+	background: linear-gradient(#24665f, #17474a); box-shadow: 0 0 0 3px #0b1f22, 0 0 0 6px #b98642, 0 0 0 9px #0b1f22, inset 0 3px 0 #ffffff26, inset 0 -5px 0 #00000038;
+	clip-path: polygon(-12px 0, 0 -12px, 100% -12px, calc(100% + 12px) 0, calc(100% + 12px) 100%, 100% calc(100% + 12px), 0 calc(100% + 12px), -12px 100%);
+	margin: 9px;
+}
+.plank:hover { background: linear-gradient(#2f8077, #1c5a59); }
+.plank:active { translate: 0 3px; }
+.plank.quiet { background: #0b1f22cc; box-shadow: 0 0 0 3px #0b1f22, 0 0 0 5px #8a6a3f, 0 0 0 8px #0b1f22; }
+.plank.quiet:hover { background: #17403c; }
+
+@media (max-width: 385px) { .plank { padding-inline: 1.15rem; font-size: 1.3rem; } }
+
+/* Pages leave with the wind. */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: 260ms ease-in both leave; }
+::view-transition-new(root) { animation: 340ms ease-out both arrive; }
+@keyframes leave { to { opacity: 0; translate: calc(var(--wx, 1) * 46px) calc(var(--wy, 0) * 46px); } }
+@keyframes arrive { from { opacity: 0; translate: calc(var(--wx, 1) * -46px) calc(var(--wy, 0) * -46px); } }
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}
