@@ -5,7 +5,7 @@ export const site = {
 	play: 'https://windroot-play.vercel.app',
 	apk: { href: '/get/Windroot.apk', size: '92 MB' } as null | { href: string; size: string },
 	windows: { href: '/get/Windroot-Windows.zip', size: '92 MB' } as null | { href: string; size: string },
-	trailer: { src: '/video/windroot-trailer.mp4?v=2', poster: '/video/trailer.webp' } as null | { src: string; poster: string },
+	trailer: { src: '/video/windroot-trailer.mp4?v=3', poster: '/video/trailer.webp' } as null | { src: string; poster: string },
 	gameplay: { src: '/video/windroot-gameplay.mp4?v=2', poster: '/video/gameplay.webp' } as null | { src: string; poster: string },
 	// Screenshots for the home page, 1920 x 1080; 5, 9 or 13 of them fill the rows. The section hides itself while this is empty.
 	shots: [
