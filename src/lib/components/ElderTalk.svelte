@@ -51,10 +51,10 @@
 	.left { margin: 0 0 -62px -70px; }
 	.right { margin-right: -30px; }
 	.quiet { filter: brightness(0.5); }
-	.page { position: relative; display: block; width: min(100%, 1080px); min-height: 170px; margin: 0 auto; text-align: left; border: 0; padding: 2.4rem 2.2rem 2.6rem; color: #35221a; background: #f0e6c9; box-shadow: 0 0 0 4px #3d261b, 0 0 0 7px #8f7a45, 0 0 0 10px #22301c, inset 0 0 0 5px #e0d2a8; font-size: 1.45rem; line-height: 1.4; }
-	.tag { position: absolute; left: 2rem; top: -1.45rem; background: linear-gradient(#24665f, #17474a); color: #fff3cf; font: 700 1.3rem/1 var(--head); padding: 0.65rem 1.1rem 0.7rem; box-shadow: 0 0 0 3px #0b1f22, 0 0 0 5px #b98642; }
+	.page { position: relative; display: block; width: min(100%, 1080px); min-height: 170px; margin: 0 auto; text-align: left; border: 1px solid transparent; border-image: url(/art/ui/page.png) 54 fill / 54px / 0 stretch; image-rendering: pixelated; background: none; padding: 2.6rem 2.6rem 2.8rem; color: #35221a; font-size: 1.45rem; line-height: 1.4; }
+	.tag { position: absolute; left: 2rem; top: -1.45rem; border: 1px solid transparent; border-image: url(/art/ui/plank-lit.png) 27 fill / 27px / 0 stretch; color: #fff3cf; font: 700 1.3rem/1 var(--head); padding: 0.95rem 1.4rem 1.05rem; }
 	.hero .tag { left: auto; right: 2rem; }
-	.foot { position: absolute; right: 1.6rem; bottom: 0.7rem; font-size: 1.02rem; color: #7b6240; }
+	.foot { position: absolute; right: 4.4rem; bottom: 1.3rem; font-size: 1.02rem; color: #7b6240; }
 	.page:hover .foot { color: var(--wax); text-decoration: underline; }
 	.said { display: block; max-width: 52ch; }
 	@media (max-width: 760px) {

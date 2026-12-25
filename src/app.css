@@ -43,18 +43,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .skip { position: absolute; left: -999px; top: 0; z-index: 50; background: var(--gold); color: var(--bark); padding: 0.6rem 1rem; }
 .skip:focus { left: 0.5rem; top: 0.5rem; }
 
-/* The plank: the one kind of button, cut like the ones in the game. */
+/* The plank: the button of the game itself, a teal plate held by a branch with two leaves. The art is cut in nine so it fits any words. */
 .plank {
-	display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.2rem; padding: 0.55rem 1.7rem 0.65rem;
-	font: 700 var(--s1) / 1 var(--head); color: #fff3cf; text-decoration: none; border: 0;
-	background: linear-gradient(#24665f, #17474a); box-shadow: 0 0 0 3px #0b1f22, 0 0 0 6px #b98642, 0 0 0 9px #0b1f22, inset 0 3px 0 #ffffff26, inset 0 -5px 0 #00000038;
-	clip-path: polygon(-12px 0, 0 -12px, 100% -12px, calc(100% + 12px) 0, calc(100% + 12px) 100%, 100% calc(100% + 12px), 0 calc(100% + 12px), -12px 100%);
-	margin: 9px;
+	display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 4rem; padding: 0.9rem 2rem 1.05rem;
+	font: 700 var(--s1) / 1 var(--head); color: #fff3cf; text-decoration: none; text-shadow: 0 2px 0 #0b1f22; background: none;
+	border: 1px solid transparent; border-image: url(/art/ui/plank-lit.png) 27 fill / 27px / 0 stretch; image-rendering: pixelated;
 }
-.plank:hover { background: linear-gradient(#2f8077, #1c5a59); }
+.plank.quiet { border-image-source: url(/art/ui/plank.png); }
+.plank:hover { filter: brightness(1.18); }
 .plank:active { translate: 0 3px; }
-.plank.quiet { background: #0b1f22cc; box-shadow: 0 0 0 3px #0b1f22, 0 0 0 5px #8a6a3f, 0 0 0 8px #0b1f22; }
-.plank.quiet:hover { background: #17403c; }
+.plank.small { min-height: 3.4rem; padding: 0.7rem 1.4rem 0.8rem; font-size: 1.1rem; }
 
 @media (max-width: 385px) { .plank { padding-inline: 1.15rem; font-size: 1.3rem; } }
 

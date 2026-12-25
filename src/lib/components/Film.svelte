@@ -25,7 +25,7 @@
 	button { overflow: hidden; outline-offset: 4px; }
 	img { width: 100%; height: 100%; object-fit: cover; }
 	.plank { position: absolute; left: clamp(1rem, 3vw, 2.2rem); bottom: clamp(1rem, 3vw, 2.2rem); }
-	button:hover .plank { background: linear-gradient(#2f8077, #1c5a59); }
+	button:hover .plank { filter: brightness(1.18); }
 	figcaption { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: 0.8rem 0; }
 	figcaption strong { font-family: var(--head); font-size: var(--s1); }
 </style>

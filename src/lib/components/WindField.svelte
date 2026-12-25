@@ -114,7 +114,7 @@
 		<p>Try it here. Turn the compass in the corner: arrows bend, and fire walks downwind. Tap the grass to shoot.</p>
 		<p class="now" aria-live="polite">The wind blows {wind.name}.{#if bent} {bent} curved {bent === 1 ? 'arrow has' : 'arrows have'} hit.{/if}</p>
 		<div class="turns" role="group" aria-label="Turn the wind">
-			<button onclick={() => wind.turn(wind.dir - 1)}>Turn left</button><button onclick={() => wind.turn(wind.dir + 1)}>Turn right</button>
+			<button class="plank small" onclick={() => wind.turn(wind.dir - 1)}>Turn left</button><button class="plank small" onclick={() => wind.turn(wind.dir + 1)}>Turn right</button>
 		</div>
 	</div>
 	<div class="field" bind:this={box}><canvas bind:this={canvas} aria-label="A meadow. An archer shoots at straw men and a witch lights the grass; both follow the wind."></canvas></div>
@@ -126,8 +126,6 @@
 	h2 { margin-bottom: 1.2rem; }
 	.now { font-weight: 700; color: var(--gold); }
 	.turns { display: flex; gap: 0.6rem; }
-	.turns button { background: #17331f; border: 2px solid #7ea35c; padding: 0.55rem 1.1rem; min-height: 44px; font: 700 1.05rem/1 var(--head); }
-	.turns button:hover { background: #20472c; }
 	.field { min-height: 620px; overflow: hidden; position: relative; }
 	canvas { position: absolute; left: 0; top: 0; cursor: crosshair; touch-action: manipulation; }
 	@media (max-width: 900px) { section { display: block; } .words { margin: 0; padding: 3rem var(--edge) 1.6rem; background: #274b2b; } .field { min-height: 0; height: 64svh; } }

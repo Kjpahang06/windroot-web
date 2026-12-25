@@ -27,6 +27,7 @@
 			<a class="plank" href="/play">Play in your browser</a>
 			{#if site.trailer || site.gameplay}<a class="plank quiet" href="/trailers">Watch the trailer</a>{:else}<a class="plank quiet" href="/story">Read the story</a>{/if}
 		</div>
+		<img class="twig pixel" src="/art/ui/branch.png" alt="" width="232" height="32" />
 	</div>
 </section>
 
@@ -63,7 +64,8 @@
 	.say { position: absolute; left: var(--edge); top: 50%; translate: 0 -46%; width: min(46vw, 700px); z-index: 3; text-shadow: 0 2px 0 #0b1f22; }
 	.say h1 img { width: 100%; height: auto; filter: drop-shadow(0 6px 0 #0b1f2288); }
 	.say p { font-size: var(--s1); line-height: 1.35; max-width: 21em; margin: 1.5rem 0; color: #fff6dc; }
-	.go { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin-left: -9px; }
+	.go { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; }
+	.twig { width: 464px; height: auto; margin: 1.1rem 0 0 -14px; }
 	.film { background: #10251f; padding: clamp(2.5rem, 6vw, 5rem) var(--edge); }
 	.film > :global(figure) { max-width: 1280px; margin: 0 auto; }
 	.root { background: linear-gradient(#160f0c, #211610); padding: clamp(3rem, 7vw, 6rem) var(--edge); display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem 5rem; align-items: end; }
@@ -77,5 +79,6 @@
 		.say h1 img { max-width: 560px; margin: 0 auto; }
 		.say p { margin: auto auto 0.8rem 0; }
 		.go { padding-right: 60px; }
+		.twig { display: none; }
 	}
 </style>
