@@ -6,12 +6,13 @@
 	import Road from '#lib/components/Road.svelte';
 	import ElderTalk from '#lib/components/ElderTalk.svelte';
 	import Film from '#lib/components/Film.svelte';
+	import About from '#lib/components/About.svelte';
 	import Branches from '#lib/components/Branches.svelte';
 	import Shots from '#lib/components/Shots.svelte';
 	import Questions from '#lib/components/Questions.svelte';
 	import Rail from '#lib/components/Rail.svelte';
 	import { site } from '#lib/site.ts';
-	const stops: [string, string][] = [['sky', 'The sky'], ['branches', 'Everything in it'], ['wind', 'The wind'], ['heroes', 'Heroes'], ['lands', 'Lands'], ['elders', 'Elders'], ['roots', 'Begin']];
+	const stops: [string, string][] = [['sky', 'The sky'], ['about', 'What it is'], ['branches', 'Everything in it'], ['wind', 'The wind'], ['heroes', 'Heroes'], ['lands', 'Lands'], ['elders', 'Elders'], ['roots', 'Begin']];
 </script>
 
 <Head title="Windroot: carry the last seed through a world without wind" text="A pixel art action roguelite where the wind blows in eight directions and decides every fight. Sixteen heroes, ten lands, ten elders. Play it in your browser." />
@@ -30,6 +31,8 @@
 		<img class="twig pixel" src="/art/ui/branch.png" alt="" width="232" height="32" />
 	</div>
 </section>
+
+<div id="about"><About /></div>
 
 {#if site.trailer}
 	<section class="film" aria-label="Trailer">
