@@ -6,9 +6,9 @@
 	const h = $derived(data.hero);
 	const moves = $derived([
 		{ name: 'Strike', when: 'Attack', text: h.moves[0], evo: undefined },
-		{ name: h.skills[0], when: `First skill, comes back in ${h.wait[0]}\u00a0s`, text: h.moves[1], evo: h.evo[0] },
-		{ name: h.skills[1], when: `Second skill, comes back in ${h.wait[1]}\u00a0s`, text: h.moves[2], evo: h.evo[1] },
-		{ name: h.skills[2], when: 'Ultimate, once charged', text: h.moves[3], evo: h.evo[2] }
+		{ name: h.skills[0], when: `First skill / comes back in ${h.wait[0]}\u00a0s`, text: h.moves[1], evo: h.evo[0] },
+		{ name: h.skills[1], when: `Second skill / comes back in ${h.wait[1]}\u00a0s`, text: h.moves[2], evo: h.evo[1] },
+		{ name: h.skills[2], when: 'Ultimate / once charged', text: h.moves[3], evo: h.evo[2] }
 	]);
 	const wear = ['', '-a', '-b'];
 </script>
@@ -26,7 +26,7 @@
 
 	<header>
 		<h1>{h.name}</h1>
-		<p class="role">{h.role}, {h.cost ? `woken with ${h.cost} Rootlight at the World Tree` : 'awake from the start'}</p>
+		<p class="role">{h.role} / {h.cost ? `woken with ${h.cost} Rootlight at the World Tree` : 'awake from the start'}</p>
 		<p class="lead">{h.how}</p>
 		<p class="soft">{h.person}.</p>
 	</header>

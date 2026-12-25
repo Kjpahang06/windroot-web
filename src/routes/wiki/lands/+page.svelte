@@ -30,7 +30,7 @@
 <ol class="road">
 	{#each stops as s (s.name)}
 		<li>
-			<h2>The {s.name.toLowerCase()} land, {s.lands.length === 3 ? 'one of three' : 'one of two'}</h2>
+			<h2>The {s.name.toLowerCase()} land / {s.lands.length === 3 ? 'one of three' : 'one of two'}</h2>
 			<ul>{#each s.lands as l (l.id)}{@render land(l)}{/each}</ul>
 		</li>
 	{/each}

@@ -20,7 +20,7 @@
 	$effect.pre(() => { void groups; settle(results); });
 	const with_: Record<string, string> = { Attack: 'your attack', 'Skill 1': 'your first skill', 'Skill 2': 'your second skill', Skills: 'both skills', Ultimate: 'your ultimate', Dash: 'your dash' };
 	const when: Record<string, string> = { Kills: 'Works when you bring something down', Poison: 'Works on poison', Burn: 'Works on fire', Wind: 'Works with the wind', 'Stand still': 'Works while you stand still', Death: 'Works when you would fall', Hurt: 'Works when you are hurt', Frozen: 'Works on what is frozen', 'Every 8 s': 'Works every 8 s', Move: 'Works while you move', Hits: 'Works when you hit', Crits: 'Works on critical hits' };
-	const tag = (b: { rarity: string; skill: string }) => (with_[b.skill] ? `${b.rarity}, changes ${with_[b.skill]}` : `${b.rarity}. ${when[b.skill] ?? b.skill}`);
+	const tag = (b: { rarity: string; skill: string }) => (with_[b.skill] ? `${b.rarity} / changes ${with_[b.skill]}` : `${b.rarity} / ${when[b.skill] ?? b.skill}`);
 </script>
 
 <svelte:head>

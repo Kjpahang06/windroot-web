@@ -20,7 +20,7 @@
 				<span class="stand"><Sprite src="/art/heroes/{h.id}-s.webp" w={64} h={64} frames={12} cols={12} rows={5} row={1} scale={3} seconds={0.9} play="hover" lazy={i > 7} /></span>
 				<span class="name">{h.name}</span>
 			</a>
-			<p class="role">{h.role}, {h.cost ? `${h.cost} Rootlight` : 'awake from the start'}</p>
+			<p class="role">{h.role} / {h.cost ? `${h.cost} Rootlight` : 'awake from the start'}</p>
 			<p>{h.summary}</p>
 		</li>
 	{/each}
