@@ -7,7 +7,7 @@
 	<div class="in">
 		<img src="/art/studio.webp" alt="Pzytrix Studio" width="160" height="160" loading="lazy" />
 		<div>
-			<p>Windroot is made by Klynt James at Pzytrix Studio.</p>
+			<p>Windroot is made by Klynt James&nbsp;/ Pzytrix Studio.</p>
 			<p class="small">This site sets no cookies, loads nothing from anyone else and does not watch what you do.</p>
 		</div>
 		<nav aria-label="Footer">
