@@ -1,10 +1,12 @@
 <script lang="ts">
 	import { fade } from 'svelte/transition';
+	import Sprite from './Sprite.svelte';
 	// A run is four places. At each one there is a choice, as in the game: this is the real map.
 	import lands from '#lib/data/lands.json';
 	import Viewer from './Viewer.svelte';
 	const stages = [0, 1, 2, 3].map((s) => lands.filter((l) => l.stage === s && !l.secret));
 	const ask = ['Where do you begin?', 'Then where?', 'Deeper now.', 'The last place before the Tree.'];
+	const place = ['First land', 'Second land', 'Third land', 'Last land'];
 	const soft = { duration: 300 };
 	let road = $state<(string | null)[]>([null, null, null, null]);
 	const open = stages.flat();
@@ -33,17 +35,34 @@
 			{/each}
 		</div>
 	{/each}
-	<div class="end" aria-live="polite">
-		{#if done}
-			<div in:fade={soft}>
-			<h3>Your road</h3>
-			<p>{chosen.map((l) => l!.name).join(', then ')}, and home to the World Tree.</p>
-			<p>{chosen.map((l) => l!.elderName).join(', ')} will each ask you to stop.</p>
-			<a class="plank" href="/play">Walk it</a>
-			</div>
-		{:else}
-			<p>{road.filter(Boolean).length} of 4 chosen.</p>
-		{/if}
+	<!-- The road itself: always there, and filled in land by land. It keeps its height, so nothing jumps. -->
+	<div class="end">
+		<h3>Your road</h3>
+		<ol class="road">
+			{#each chosen as l, s (s)}
+				<li class={{ walked: l }}>
+					<a href="#fork-{s}" aria-label={l ? `${place[s]}: ${l.name}, ${l.elderName}. Change it` : `${place[s]}: choose one`}>
+						<span class="pic">
+							{#if l}{#key l.id}<span class="land" style="background-image:url(/art/lands/{l.id}.webp)" in:fade={soft}><Sprite src="/art/elders/{l.elder}.webp" w={144} frames={8} cols={12} rows={2} scale={2} seconds={1.6} /></span>{/key}
+							{:else}<img class="seed" src="/art/bits/seed.webp" alt="" width="22" height="24" loading="lazy" />{/if}
+						</span>
+						<b>{l ? l.name : place[s]}</b>
+						<span class="who">{l ? l.elderName : 'Not chosen yet'}</span>
+					</a>
+				</li>
+			{/each}
+			<li class={['home', { walked: done }]}>
+				<div>
+					<span class="pic"><img src="/art/lands/tree0.webp" alt="" width="900" height="270" loading="lazy" /><img class="green" src="/art/lands/tree4.webp" alt="" width="900" height="270" loading="lazy" /></span>
+					<b>The World Tree</b>
+					<span class="who">{done ? 'It is waiting for the seed' : 'Home, at the end of the road'}</span>
+				</div>
+			</li>
+		</ol>
+		<div class="foot">
+			<p aria-live="polite">{done ? 'Four elders stand on it, and each will ask you to stop.' : `Pick one land from each row above. ${road.filter(Boolean).length} of 4 chosen.`}</p>
+			{#if done}<a class="plank" href="/play" in:fade={soft}>Walk it</a>{/if}
+		</div>
 	</div>
 	<Viewer bind:this={view} {pictures} label="The lands from the air" />
 </section>
@@ -69,14 +88,43 @@
 	.picked .place:not(.on) img { filter: brightness(0.6) saturate(0.7); }
 	.picked .place:not(.on):hover img { filter: none; }
 	.place:focus-visible { outline: 4px solid var(--gold); outline-offset: -6px; }
-	.end { padding: 2.2rem var(--edge) 0; min-height: 21rem; }
-	.end h3 { font-size: var(--s2); margin-bottom: 0.6rem; }
-	.end .plank { margin-top: 1rem; }
+	.end { padding: 3rem var(--edge) 0; }
+	.end h3 { font-size: var(--s2); margin-bottom: 1.4rem; }
+	.road { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 clamp(14px, 2.2vw, 40px); }
+	.road li { position: relative; }
+	/* the branch from one land to the next: bare wood, and gold once you have been there */
+	.road li:not(:last-child)::after { content: ''; position: absolute; left: 100%; top: calc(clamp(130px, 14vw, 230px) / 2 - 6px); width: clamp(14px, 2.2vw, 40px); height: 12px; background: linear-gradient(#17100c 0 3px, #8a6642 3px 6px, #5f442c 6px 9px, #17100c 9px); transition: filter 300ms; }
+	.road li.walked:not(:last-child)::after { background: linear-gradient(#17100c 0 3px, #ffdf8a 3px 6px, #d8932f 6px 9px, #17100c 9px); }
+	.road a, .road li > div { display: grid; color: inherit; text-decoration: none; }
+	.pic { position: relative; display: grid; place-items: center; height: clamp(130px, 14vw, 230px); padding: 0; border: 1px solid transparent; border-image: url(/art/ui/frame.png) 27 / 27px / 0 stretch; image-rendering: pixelated; background: #0f1b1c padding-box; }
+	.pic::after { content: ''; position: absolute; inset: -1px; border: 1px solid transparent; border-image: url(/art/ui/frame.png) 27 / 27px / 0 stretch; pointer-events: none; }
+	.land, .home img { position: absolute; inset: 9px; }
+	.land { background-size: cover; background-position: 50% 100%; overflow: hidden; }
+	.land :global(.sprite) { position: absolute; left: calc(50% - var(--w) / 2); top: calc(50% - var(--h) / 2); }
+	.home img { width: calc(100% - 18px); height: calc(100% - 18px); object-fit: cover; object-position: 80% 50%; }
+	.home .green { opacity: 0; transition: opacity 900ms; }
+	.home.walked .green { opacity: 1; }
+	.seed { width: 44px; height: 48px; image-rendering: pixelated; filter: grayscale(1) brightness(0.55); }
+	.road b { font: 700 var(--s1) / 1.15 var(--head); margin-top: 0.9rem; color: #fff3cf; }
+	.road li:not(.walked) b { color: #c9bc95; }
+	.who { font-size: 1.1rem; line-height: 1.3; color: #c9bc95; margin-top: 0.2rem; min-height: 2.6em; }
+	.road a:hover b { text-decoration: underline; text-underline-offset: 0.18em; }
+	.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 2rem; min-height: 4rem; margin-top: 1rem; }
+	.foot p { margin: 0; }
+	@media (max-width: 1350px) { .land :global(.sprite) { scale: 0.5; } }
+	@media (min-width: 1900px) { .home img { object-position: 96% 50%; } }
 	@media (max-width: 760px) {
 		.fork { display: block; }
 		.place { width: 100%; height: 50vw; padding-left: var(--edge); margin-bottom: 6px; }
 		.rule { min-height: 0; }
-		.end { min-height: 24rem; }
+		.road { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+		.road a, .road li > div { grid-template-columns: 44% minmax(0, 1fr); grid-template-rows: 1fr 1fr; column-gap: 1.1rem; }
+		.pic { grid-row: 1 / 3; height: 29vw; min-height: 104px; }
+		.road b { align-self: end; margin: 0; font-size: 1.3rem; }
+		.who { min-height: 0; }
+		.road li:not(:last-child)::after { left: 22%; top: 100%; width: 12px; height: 14px; margin-left: -6px; background: linear-gradient(90deg, #17100c 0 3px, #8a6642 3px 6px, #5f442c 6px 9px, #17100c 9px); }
+		.road li.walked:not(:last-child)::after { background: linear-gradient(90deg, #17100c 0 3px, #ffdf8a 3px 6px, #d8932f 6px 9px, #17100c 9px); }
+		.foot { min-height: 8.5rem; align-content: start; }
 	}
-	@media (prefers-reduced-motion: reduce) { .place img, .name { transition: none; } }
+	@media (prefers-reduced-motion: reduce) { .place img, .name, .home .green { transition: none; } }
 </style>
