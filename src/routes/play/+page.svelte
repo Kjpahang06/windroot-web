@@ -14,7 +14,7 @@
 		await table.requestFullscreen().catch(() => { location.href = site.play; });
 		frame?.focus();
 	}
-	const keys = [['Move', 'W A S D', 'Left thumb, anywhere on the left half'], ['Aim', 'Mouse', 'Drag a skill button'], ['Attack', 'Left click', 'Large round button'], ['Two skills', 'Right click or Q / E', 'The two buttons beside it'], ['Ultimate / once charged', 'R', 'The glowing button'], ['Dash / nothing can hurt you in it', 'Space', 'Dash button'], ['Choose the wind when Gale is full', 'G', 'Gale button'], ['Use / open / talk', 'F', 'Shows up when something is near']];
+	const keys = [['Move', 'W A S D', 'Left thumb, anywhere on the left half'], ['Aim', 'Mouse', 'Drag a skill button'], ['Attack', 'Left click', 'Large round button'], ['Two skills', 'Right click (or Q) / E', 'The two buttons beside it'], ['Ultimate / once charged', 'R', 'The glowing button'], ['Dash / nothing can hurt you in it', 'Space', 'Dash button'], ['Choose the wind when Gale is full', 'G', 'Gale button'], ['Use / open / talk', 'F', 'Shows up when something is near']];
 </script>
 
 <Head title="Play Windroot in your browser" text="Play the whole game in your browser, on a computer, phone or tablet. Nothing to install." picture="/art/share.jpg" />
