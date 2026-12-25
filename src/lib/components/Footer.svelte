@@ -26,5 +26,5 @@
 	nav a { padding: 0.75rem 0; text-decoration: none; }
 	nav a:hover { color: var(--gold); }
 	@media (max-width: 800px) { .in { grid-template-columns: auto 1fr; padding-right: var(--edge); padding-bottom: 6.5rem; } nav { grid-column: 1 / -1; grid-template-columns: repeat(5, auto); justify-content: start; gap: 0 1.2rem; } img { width: 78px; height: 78px; } }
-	@media (max-width: 420px) { nav { gap: 0 0.95rem; } }
+	@media (max-width: 420px) { nav { display: flex; flex-wrap: wrap; gap: 0 0.95rem; } }
 </style>
