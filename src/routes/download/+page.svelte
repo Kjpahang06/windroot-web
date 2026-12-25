@@ -37,7 +37,7 @@
 
 <style>
 	.wrap { max-width: 60rem; padding: clamp(2rem, 5vw, 4rem) var(--edge) 5rem; }
-	.phone { width: 100%; height: auto; margin-top: 2rem; border: 10px solid #0a1214; box-shadow: 0 0 0 2px #40605c; border-radius: 26px; }
+	.phone { width: 100%; height: auto; background: #17403c; margin-top: 2rem; border: 10px solid #0a1214; box-shadow: 0 0 0 2px #40605c; border-radius: 26px; }
 	section { margin-top: 3rem; }
 	h2 { font-size: var(--s2); margin-bottom: 0.9rem; }
 	h3 { margin: 1.4rem 0 0.5rem; }
