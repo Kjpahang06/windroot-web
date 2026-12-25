@@ -1,7 +1,7 @@
 <script lang="ts">
 	// What the game is, for someone who has never heard of it. Written on a page from the game's own book.
 	import { site } from '#lib/site.ts';
-	const on = $derived(['Browser', site.apk && 'Android', site.windows && 'Windows'].filter(Boolean).join(' / '));
+	const on = $derived(['Browser', site.apk && 'Android', site.windows && 'Windows'].filter(Boolean).join('\u00a0/ '));
 </script>
 
 <section aria-labelledby="about-h">
@@ -16,9 +16,9 @@
 			<div><dt>Kind of game</dt><dd>Action roguelite with a story mode</dd></div>
 			<div><dt>Players</dt><dd>One</dd></div>
 			<div><dt>Plays on</dt><dd>{on}</dd></div>
-			<div><dt>Controls</dt><dd>Keyboard and mouse / Controller / Touch</dd></div>
-			<div><dt>Languages</dt><dd>English / Filipino / Spanish</dd></div>
-			<div><dt>Made by</dt><dd>Klynt James / Pzytrix Studio</dd></div>
+			<div><dt>Controls</dt><dd>Keyboard and mouse&nbsp;/ Controller&nbsp;/ Touch</dd></div>
+			<div><dt>Languages</dt><dd>English&nbsp;/ Filipino&nbsp;/ Spanish</dd></div>
+			<div><dt>Made by</dt><dd>Klynt James&nbsp;/ Pzytrix Studio</dd></div>
 		</dl>
 	</div>
 </section>
