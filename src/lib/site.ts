@@ -3,7 +3,7 @@ export const site = {
 	name: 'Windroot',
 	url: 'https://windroot-web.vercel.app',
 	play: 'https://windroot-play.vercel.app',
-	apk: { href: '/get/Windroot.apk', size: '92 MB' } as null | { href: string; size: string },
+	apk: null as null | { href: string; size: string },
 	windows: null as null | { href: string; size: string },
 	trailer: null as null | { src: string; poster: string },
 	gameplay: null as null | { src: string; poster: string },
